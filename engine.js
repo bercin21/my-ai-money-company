@@ -184,6 +184,26 @@
     const cap = gap > 0 ? 0 : left;
     return { left, goal, gap, cap, allowed: Math.min(own, cap), over: own > cap, monthsToGoal: gap > 0 && left > 0 ? Math.ceil(gap / left) : gap > 0 ? null : 0 };
   }
+  /* Danışman'ın oranlarını denetler: toplam 100 olur, kesinliğe yakın oran ve aşırı riskli dağılım engellenir. */
+  const PROFILES = { temkinli: { label: 'Temkinli', risky: 15, btc: 0 }, dengeli: { label: 'Dengeli', risky: 40, btc: 5 }, atak: { label: 'Atak', risky: 70, btc: 15 } };
+  const to100 = a => { const s = a.reduce((x, y) => x + y, 0), r = a.map(x => Math.floor(x / s * 100)); r[r.indexOf(Math.max(...r))] += 100 - r.reduce((x, y) => x + y, 0); return r; };
+  const tone = d => d >= 20 ? 'iyi olabilir' : d >= 6 ? 'hafif olumlu' : d > -6 ? 'kararsız' : d > -20 ? 'zayıf görünüyor' : 'şu an zorlayıcı';
+  function opinion(raw) {
+    const seen = {}, outlook = [], notes = [], pos = v => { v = num(v); return v !== null && v >= 0 ? v : null; };
+    (Array.isArray(raw && raw.outlook) ? raw.outlook : []).forEach(o => {
+      const v = o && BT[o.key] && !seen[o.key] ? [pos(o.up), pos(o.flat), pos(o.down)] : [null]; if (v.includes(null) || !(v[0] + v[1] + v[2] > 0)) return;
+      let [u, f, x] = to100(v); if (u > 70) { f += u - 70; u = 70; notes.push(BT[o.key] + ' için olumlu oran %70 üst sınırına indirildi.'); } if (x > 70) { f += x - 70; x = 70; notes.push(BT[o.key] + ' için olumsuz oran %70 üst sınırına indirildi.'); }
+      seen[o.key] = 1; outlook.push({ key: o.key, up: u, flat: f, down: x, tone: tone(u - x), why: String(o.why || ''), wrongIf: String(o.wrongIf || '') });
+    });
+    const mixes = {};
+    for (const k in PROFILES) {
+      const m = raw && raw.mixes && raw.mixes[k], keys = Object.keys(BT), v = keys.map(x => pos(m && m[x]) || 0); if (!(v.reduce((a, b) => a + b, 0) > 0)) continue;
+      const w = {}, L = PROFILES[k]; to100(v).forEach((x, i) => w[keys[i]] = x);
+      const b0 = w.BTC, r0 = w.BIST; w.BTC = Math.min(w.BTC, L.btc); w.BIST = Math.min(w.BIST, L.risky - w.BTC);
+      const back = b0 - w.BTC + r0 - w.BIST; if (back) { w.FON += back; notes.push(L.label + ' dağılımda riskli pay sınıra indirildi, %' + back + ' fona aktarıldı.'); } mixes[k] = w;
+    }
+    return { outlook, mixes, notes };
+  }
   /* Risk Yöneticisi'nin kullandığı hazır sayılar. */
   function riskTable(weight, price, closes) {
     const w = Math.min(LIMIT.maxWeight, weight || 10) / 100, c = (closes || []).map(num).filter(x => x > 0);
@@ -191,6 +211,6 @@
     let vol = null; if (c.length >= 4) { const r = c.slice(1).map((x, i) => x / c[i] - 1), m = r.reduce((a, b) => a + b, 0) / r.length; vol = Math.sqrt(r.reduce((a, b) => a + (b - m) ** 2, 0) / (r.length - 1)); }
     return { agirlik: w * 100, fiyat: price, rows, oynaklik: vol, enDusuk: c.length ? Math.min(...c) : null, enYuksek: c.length ? Math.max(...c) : null, dusus: c.length > 1 ? drawdown(c) : null };
   }
-  const E = { ASSETS, MARKETS, PORTFOLIOS, LIMIT, HIST, BT, num, localDay, priceBook, at, last, guard, replay, scores, bench, backtest, needRate, budget, riskTable, drawdown };
+  const E = { PROFILES, opinion, ASSETS, MARKETS, PORTFOLIOS, LIMIT, HIST, BT, num, localDay, priceBook, at, last, guard, replay, scores, bench, backtest, needRate, budget, riskTable, drawdown };
   if (typeof module !== 'undefined' && module.exports) module.exports = E; else root.Engine = E;
 })(typeof self !== 'undefined' ? self : this);

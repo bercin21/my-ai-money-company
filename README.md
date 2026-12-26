@@ -1,6 +1,6 @@
 # My AI Money Company
 
-13 yapay zekâ ajanının çalıştığı, içinde yürünebilen üç boyutlu bir sanal yatırım ofisi.
+14 yapay zekâ ajanının çalıştığı, içinde yürünebilen üç boyutlu bir sanal yatırım ofisi.
 
 **Yalnızca simülasyondur.** Gerçek para işlemi yoktur, hiçbir aracı kuruma bağlanmaz ve yatırım tavsiyesi vermez.
 
@@ -9,6 +9,7 @@
 - **Ofis:** Blok karakterli ofis. Bir karakter yalnızca gerçek bir görev sürerken "çalışıyor" görünür.
 - **Toplantı:** Haber, temel, teknik ve piyasa analizi → risk → denetim → itirazlara yanıt → CEO kararı.
 - **Sanal portföy:** 100, 1.000, 10.000 ve 50.000 TL ile başlayan dört kasa, komisyon ve en büyük düşüş dahil.
+- **Danışman:** Varlık türlerine olasılık yüzdesi ve üç risk düzeyi için örnek dağılım. Geneldir, kişisel tavsiye değildir.
 - **Ajan karnesi:** Tutan ve tutmayan tahminler ajan ajan sayılır.
 - **Geçmiş veri testi:** Ocak-Ekim 2026 aylık değişimleriyle, canlı portföyden ayrı.
 - **Bütçe kalkanı:** Yatırım bütçesi, yaşam gideri ve acil durum parasından sonra gelir.

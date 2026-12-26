@@ -15,3 +15,5 @@ b=E.backtest({BIST:100},10000,1000);A.equal(b.paid,19000);A(b.dd<-.2);console.lo
 A(Math.abs(E.needRate(50000,100000,12,0)-(2**(1/12)-1))<1e-9);A.equal(E.needRate(50000,60000,12,1000),0);
 b=E.budget({income:50000,expenses:35000,emergency:40000,months:3,invest:5000});A.equal(b.gap,65000);A.equal(b.allowed,0);A.equal(b.monthsToGoal,5);
 console.log('motor testleri geçti');
+{const o=E.opinion({outlook:[{key:'BIST',up:95,flat:3,down:2},{key:'ALTIN',up:1,flat:1,down:1},{key:'BIST',up:1,flat:1,down:1},{key:'X',up:1,flat:1,down:1},{key:'USD',up:'a',flat:1,down:1}],mixes:{temkinli:{BIST:50,BTC:20,FON:30},atak:{BIST:3,ALTIN:3,USD:3},dengeli:{}}});
+A.equal(o.outlook.length,2);A.equal(o.outlook[0].up,70);o.outlook.forEach(x=>A.equal(x.up+x.flat+x.down,100));A.equal(o.mixes.temkinli.BTC,0);A.equal(o.mixes.temkinli.BIST,15);A.equal(o.mixes.temkinli.FON,85);A(!o.mixes.dengeli);A.equal(Object.values(o.mixes.atak).reduce((a,b)=>a+b),100);A.equal(E.opinion(null).outlook.length,0);console.log('danışman testleri geçti');}

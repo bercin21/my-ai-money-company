@@ -1,8 +1,8 @@
 /* Üç boyutlu ofis. Yalnızca gösterir: karakter, ancak gerçek bir görev sürerken "çalışıyor" görünür. */
 (function () {
   const T = window.THREE; if (!T) return;
-  const DESKS = { ceo: [0, -11, 0], global: [-13, -10, 0], bist: [-7, -10, 0], us: [7, -10, 0], crypto: [13, -10, 0], fund: [-15, -3.5, 1], news: [-15, 2.5, 1], hunter: [-15, 8.5, 1], fundamental: [15, -3.5, 3], technical: [15, 2.5, 3], risk: [15, 8.5, 3], business: [-6, 11, 2], auditor: [6, 11, 2] };
-  const RUGS = [[0, -11, 6, 5, 0xe2332d], [-10, -10, 11.5, 5, 0x2f8fd0], [10, -10, 11.5, 5, 0x2f8fd0], [-15, 2.5, 5, 18, 0x8f7be0], [15, 2.5, 5, 18, 0x50606e], [-6, 11, 7, 5, 0x35b36b], [6, 11, 7, 5, 0x50606e]];
+  const DESKS = { ceo: [0, -11, 0], global: [-13, -10, 0], bist: [-7, -10, 0], us: [7, -10, 0], crypto: [13, -10, 0], fund: [-15, -3.5, 1], news: [-15, 2.5, 1], hunter: [-15, 8.5, 1], fundamental: [15, -3.5, 3], technical: [15, 2.5, 3], risk: [15, 8.5, 3], business: [-5.4, 11, 2], advisor: [-10.4, 11, 2], auditor: [6, 11, 2] };
+  const RUGS = [[0, -11, 6, 5, 0xe2332d], [-10, -10, 11.5, 5, 0x2f8fd0], [10, -10, 11.5, 5, 0x2f8fd0], [-15, 2.5, 5, 18, 0x8f7be0], [15, 2.5, 5, 18, 0x50606e], [-5.4, 11, 4.6, 5, 0x35b36b], [-10.4, 11, 4.6, 5, 0x9a6bd1], [6, 11, 7, 5, 0x50606e]];
   window.createOffice = function (cv, agents, on) {
     let r; try { r = new T.WebGLRenderer({ canvas: cv, antialias: true, powerPreference: 'low-power' }); } catch (e) { return null; }
     r.setPixelRatio(Math.min(devicePixelRatio || 1, 1.75)); r.shadowMap.enabled = true; r.shadowMap.type = T.PCFSoftShadowMap;
