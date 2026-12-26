@@ -1,0 +1,2252 @@
+{
+ "reports": [
+  {
+   "id": "k08",
+   "agent": "news",
+   "at": 1798297030158,
+   "checks": [
+    {
+     "a": "Bilanço haberi iki yayında aynı yönde; asıl belge KAP bildirimi, onu ayrıca açmadım.",
+     "q": "Haber doğru mu?"
+    },
+    {
+     "a": "İkincil kaynak, orta.",
+     "q": "Kaynak güvenilir mi?"
+    },
+    {
+     "a": "Bilanço geçmişi anlatır; petrol dolaylı etkiler.",
+     "q": "Satışları etkileyebilir mi?"
+    },
+    {
+     "a": "Evet, yakıt pahalı kalırsa olumsuz.",
+     "q": "Kârlılık etkilenebilir mi?"
+    },
+    {
+     "a": "Beklentiyi aşan kâr yukarı, petrol aşağı çeker.",
+     "q": "Beklentiler değişebilir mi?"
+    },
+    {
+     "a": "25 Aralık’ta −%0,88, olağan dışı değil.",
+     "q": "Fiyat ya da hacimde olağan dışı hareket var mı?"
+    },
+    {
+     "a": "Büyük olasılıkla, bilanço kasım başında açıklandı.",
+     "q": "Zaten fiyatlanmış olabilir mi?"
+    },
+    {
+     "a": "Bilanço etkisi geçici, petrol belirsiz.",
+     "q": "Etki geçici mi, uzun vadeli mi?"
+    }
+   ],
+   "confidence": 55,
+   "headline": "THYAO için ana haber beklentiyi aşan çeyrek",
+   "meeting": "k-thyao",
+   "objections": [],
+   "points": [
+    "61,5 milyar TL çeyreklik net kâr açıklandı",
+    "Brent 90,80 dolar, yakıt havayolunun en büyük giderlerinden"
+   ],
+   "sources": [
+    {
+     "title": "Finans Hattı, 3. çeyrek",
+     "url": "https://finanshatti.com/thyao-bilanco-analizi-3-ceyrekte-beklentileri-asti-2/"
+    },
+    {
+     "title": "Swingfolio, petrol",
+     "url": "https://swingfolio.com/daily/us/2026-12-24/afternoon"
+    }
+   ],
+   "status": "bitti",
+   "summary": "Üçüncü çeyrek net kârı 1,29 milyar dolar, piyasa beklentisi 1,038 milyar dolardı. Buna karşılık petrol, tanker saldırılarının ardından yüksek. Son günlerde şirkete özgü yeni bir olay bulamadım.",
+   "task": "THYAO: 1. Haber incelemesi",
+   "trigger": "kurulum",
+   "unknowns": [
+    "Yakıt riskinden korunma oranı bulunamadı"
+   ],
+   "view": "nötr"
+  },
+  {
+   "id": "k09",
+   "agent": "fundamental",
+   "at": 1798297090158,
+   "confidence": 55,
+   "headline": "Çeyrek güçlü, dokuz ay yatay",
+   "meeting": "k-thyao",
+   "metrics": [
+    {
+     "k": "3. çeyrek net kâr",
+     "v": "61,5 milyar TL (1,29 milyar $)"
+    },
+    {
+     "k": "9 aylık net kâr",
+     "v": "80,3 milyar TL, yıllık −%1"
+    },
+    {
+     "k": "Hasılat",
+     "v": "yıllık +%42"
+    }
+   ],
+   "objections": [],
+   "points": [
+    "Yaz çeyreği mevsimsel olarak güçlüdür",
+    "İş Yatırım 455 TL hedefle olumlu görüşte; bu bir kurum tahminidir"
+   ],
+   "sources": [
+    {
+     "title": "Finans Hattı, 3. çeyrek",
+     "url": "https://finanshatti.com/thyao-bilanco-analizi-3-ceyrekte-beklentileri-asti-2/"
+    },
+    {
+     "title": "Finans Hattı, 9 ay",
+     "url": "https://finanshatti.com/thyao-2026-3-ceyrek-bilancosu-aciklandi-kar-marjinda-son-durum/"
+    },
+    {
+     "title": "İş Yatırım şirket kartı",
+     "url": "https://www.isyatirim.com.tr/tr-tr/analiz/hisse/Sayfalar/sirket-karti.aspx?hisse=THYAO"
+    }
+   ],
+   "status": "bitti",
+   "summary": "Üçüncü çeyrek kârı yıllık %9,7 arttı. Dokuz aylık kâr ise 80,3 milyar TL ile geçen yılın yaklaşık %1 altında, hasılat %42 büyüdü. Satış büyürken kârın artmaması marjın daraldığını gösterir.",
+   "task": "THYAO: 2. Temel analiz",
+   "trigger": "kurulum",
+   "unknowns": [
+    "Net borç ve yakıt giderinin ayrıntısı bulunamadı"
+   ],
+   "view": "olumlu"
+  },
+  {
+   "id": "k10",
+   "agent": "technical",
+   "at": 1798297150158,
+   "closes": [
+    {
+     "at": "2026-12-18",
+     "p": 337.75
+    },
+    {
+     "at": "2026-12-22",
+     "p": 333.5
+    },
+    {
+     "at": "2026-12-25",
+     "p": 337.25
+    }
+   ],
+   "confidence": 45,
+   "headline": "Fiyat 333-340 TL arasında sıkışık",
+   "levels": [
+    {
+     "k": "son düşük kapanış",
+     "src": "Borsatek, 22 Aralık",
+     "v": 333.5
+    }
+   ],
+   "meeting": "k-thyao",
+   "objections": [],
+   "points": [
+    "25 Aralık hacmi 2,16 milyar TL, 22 Aralık hacmi yaklaşık 7,31 milyar TL",
+    "Tatil haftasında düşük hacim sinyali zayıflatır"
+   ],
+   "sources": [
+    {
+     "title": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963"
+    },
+    {
+     "title": "Borsatek, 18 Aralık",
+     "url": "https://www.borsatek.com/bist-100-endeksi-11000-direncini-asti/"
+    },
+    {
+     "title": "Borsatek, 22 Aralık",
+     "url": "https://www.borsatek.com/bist-100-astor-dusus-pce-verisi/"
+    },
+    {
+     "title": "Mynet Finans",
+     "url": "https://finans.mynet.com/borsa/"
+    }
+   ],
+   "status": "bitti",
+   "summary": "Bulduğum kapanışlar dar bir aralıkta: 18 Aralık 337,75, 22 Aralık 333,50, 25 Aralık 337,25 TL. Belirgin bir yön yok. Bir aralık ancak hacimle kırılırsa anlam kazanır.",
+   "task": "THYAO: 3. Teknik analiz",
+   "trigger": "kurulum",
+   "unknowns": [
+    "Üç kapanıştan güvenilir oynaklık hesabı çıkmaz"
+   ],
+   "view": "nötr"
+  },
+  {
+   "id": "k11",
+   "agent": "bist",
+   "at": 1798297210158,
+   "confidence": 50,
+   "headline": "Endeks toparlanıyor ama faiz çıtası yüksek",
+   "meeting": "k-thyao",
+   "objections": [],
+   "points": [
+    "BIST 100 haftalık +%0,58"
+   ],
+   "sources": [
+    {
+     "title": "Endeks24",
+     "url": "https://www.endeks24.com/borsa-haftayi-artida-kapatti-bist-100-de-cuma-gunu-57-hisse-dustu"
+    },
+    {
+     "title": "İntegral Yatırım, TCMB",
+     "url": "https://integralyatirim.com.tr/uploads/PDF/TCMB_PPK_Aralik-2026.pdf"
+    }
+   ],
+   "status": "bitti",
+   "summary": "BIST 100 aralıkta kasım sonuna göre toparladı. %36 politika faizi hisse için yüksek bir rakip: hisse riskini almadan da TL getirisi var. Petrol ve jeopolitik haber akışı havacılığı endeksten daha çok etkiler.",
+   "task": "THYAO: 4. Piyasa ortamı",
+   "trigger": "kurulum",
+   "unknowns": [
+    "Yıl sonu bilanço öncesi beklenti revizyonları"
+   ],
+   "view": "nötr"
+  },
+  {
+   "id": "k12",
+   "agent": "risk",
+   "at": 1798297270158,
+   "confidence": 60,
+   "headline": "Risk yüksek, pay küçük kalmalı",
+   "meeting": "k-thyao",
+   "objections": [
+    {
+     "claim": "Çeyrek kârı güçlü, görünüm olumlu",
+     "to": "fundamental",
+     "why": "Yaz çeyreği havayolunun en iyi dönemi. Dokuz aylık kâr artmamış, üstelik petrol o dönemden sonra gündemde. Tek çeyreğe bakmak yanıltır."
+    }
+   ],
+   "points": [
+    "10.000 TL kasada pay 500 TL, yalnızca 1 hisse",
+    "Tek hisse çeşitlendirme sağlamaz"
+   ],
+   "risk": "Yüksek",
+   "sources": [
+    {
+     "title": "Swingfolio, petrol",
+     "url": "https://swingfolio.com/daily/us/2026-12-24/afternoon"
+    }
+   ],
+   "status": "bitti",
+   "summary": "50.000 TL kasada %5 pay 2.500 TL eder; hisse %30 düşerse kayıp yaklaşık 750 TL. 100 ve 1.000 TL kasada bu payla tek hisse bile alınamaz. Petrol şoku tek bir gecede gelebilir.",
+   "task": "THYAO: 5. Risk hesabı ve itiraz",
+   "trigger": "kurulum",
+   "unknowns": [
+    "Şirketin yakıt korunma oranı bilinmiyor"
+   ],
+   "view": "olumsuz"
+  },
+  {
+   "id": "k13",
+   "agent": "auditor",
+   "at": 1798297330158,
+   "confidence": 60,
+   "counter": "Hiçbir şey yapmayıp TL faizinde beklemek, bu kanıt düzeyinde savunulabilir bir seçenektir.",
+   "headline": "Olumlu görüş ikincil kaynaklara dayanıyor",
+   "meeting": "k-thyao",
+   "objections": [
+    {
+     "claim": "Kurum hedef fiyatı olumlu görüşü destekler",
+     "to": "fundamental",
+     "why": "Hedefin tarihi belirtilmemiş ve hedef fiyat bir tahmindir, kanıt değildir."
+    }
+   ],
+   "points": [
+    "Yakıt korunması bilinmeden petrol riski ölçülemez"
+   ],
+   "sources": [],
+   "status": "bitti",
+   "summary": "Kâr rakamları haber sitelerinden, KAP belgesi açılmamış. Teknik rapor yalnızca üç kapanış kullanıyor. İş Yatırım hedefinin yayın tarihi raporda yok. Karar verilecekse küçük ve geri alınabilir olmalı.",
+   "task": "THYAO: 6. Bağımsız denetim",
+   "trigger": "kurulum",
+   "unknowns": [],
+   "view": "nötr"
+  },
+  {
+   "id": "k14",
+   "agent": "fundamental",
+   "at": 1798297390158,
+   "confidence": 50,
+   "headline": "İtirazların ikisi de haklı, görüşümü nötre çekiyorum",
+   "meeting": "k-thyao",
+   "objections": [],
+   "points": [
+    "Yıl sonu bilançosunda marja bakılmalı"
+   ],
+   "replyTo": [
+    {
+     "claim": "Çeyrek kârı güçlü, görünüm olumlu",
+     "from": "risk"
+    },
+    {
+     "claim": "Kurum hedef fiyatı olumlu görüşü destekler",
+     "from": "auditor"
+    }
+   ],
+   "sources": [],
+   "stance": "kabul",
+   "status": "bitti",
+   "summary": "Mevsimsellik itirazı doğru, dokuz aylık tablo büyümenin kâra dönmediğini gösteriyor. Hedef fiyatı gerekçe olarak kullanmamalıydım. Bilanço kötü değil, ama tek başına alım gerekçesi de değil.",
+   "task": "THYAO: İtiraza yanıt",
+   "trigger": "kurulum",
+   "unknowns": [
+    "Dördüncü çeyrek yakıt gideri"
+   ],
+   "view": "nötr"
+  },
+  {
+   "id": "k15",
+   "agent": "ceo",
+   "at": 1798297450158,
+   "confidence": 45,
+   "headline": "THYAO’yu bekleme listesine alıyoruz",
+   "meeting": "k-thyao",
+   "objections": [],
+   "points": [],
+   "sources": [],
+   "status": "bitti",
+   "summary": "Kanıt bir alım kararına yetmiyor. Orhan itirazları kabul edip görüşünü nötre çekti, Yavuz riski yüksek buluyor. Kural gereği karar Bekle. Yakıt korunma oranı ve dördüncü çeyrek marjı netleşince yeniden bakacağız.",
+   "task": "THYAO: 7. CEO kararı",
+   "trigger": "kurulum",
+   "unknowns": [
+    "Yakıt korunma oranı",
+    "Dördüncü çeyrek marjı"
+   ],
+   "view": "nötr"
+  },
+  {
+   "id": "k16",
+   "agent": "news",
+   "at": 1798297510158,
+   "confidence": 45,
+   "headline": "Astor 63,5 milyon euroluk sözleşme imzaladı",
+   "meeting": "",
+   "objections": [],
+   "points": [
+    "Sözleşme güç transformatörü üretiminde kullanılacak ekipmanla ilgili"
+   ],
+   "sources": [
+    {
+     "title": "BS Finans",
+     "url": "https://bsfinans.com/astor-enerji-astor-trench-63-5-milyon-euro-sozlesme-taban-21-aralik-2026/"
+    }
+   ],
+   "status": "bitti",
+   "summary": "Astor Enerji 21 Aralık’ta Trench Group ile 63,5 milyon euroluk bir sözleşmeyi KAP’ta duyurdu. İlk bakışta büyüme işareti gibi okunabilir.",
+   "task": "Astor Enerji sözleşme haberi",
+   "trigger": "kurulum",
+   "unknowns": [
+    "Teslim takvimi ve maliyete etkisi"
+   ],
+   "view": "olumlu"
+  },
+  {
+   "id": "k17",
+   "about": "k16",
+   "agent": "risk",
+   "at": 1798297570158,
+   "confidence": 70,
+   "headline": "Bu haber satış değil, satın alma sözleşmesi",
+   "meeting": "",
+   "objections": [
+    {
+     "claim": "Sözleşme büyüme işareti",
+     "to": "news",
+     "why": "Astor bu sözleşmede alıcı taraf. Kapasite hazırlığı olabilir, ama gelir değildir."
+    }
+   ],
+   "points": [
+    "Hisse 21 ve 22 Aralık’ta üst üste taban oldu (günlük en büyük düşüş sınırı)"
+   ],
+   "sources": [
+    {
+     "title": "BS Finans",
+     "url": "https://bsfinans.com/astor-enerji-astor-trench-63-5-milyon-euro-sozlesme-taban-21-aralik-2026/"
+    },
+    {
+     "title": "Yorumla, itirazın reddi",
+     "url": "https://www.yorumla.net/ekonomi/haber/astor-enerjinin-borsa-istanbul-endeks-itirazi-reddedildi-hisse-dustu/145210"
+    },
+    {
+     "title": "Borsatek, 22 Aralık",
+     "url": "https://www.borsatek.com/bist-100-astor-dusus-pce-verisi/"
+    }
+   ],
+   "status": "bitti",
+   "summary": "Haberdeki 63,5 milyon euro Astor’un kasasına girecek para değil, ekipman temini için ödeyeceği tutar. Aynı günlerde Borsa İstanbul hissenin endekslerden çıkarılacağını duyurmuştu ve şirketin itirazı reddedildi.",
+   "task": "Can raporuna itiraz",
+   "trigger": "kurulum",
+   "unknowns": [
+    "Endeks fonlarının ne kadar satış yapacağı bilinmiyor"
+   ],
+   "view": "olumsuz"
+  },
+  {
+   "id": "k18",
+   "about": "k16",
+   "agent": "news",
+   "at": 1798297630158,
+   "confidence": 60,
+   "headline": "İtiraz doğru, haberi düzeltiyorum",
+   "meeting": "",
+   "objections": [],
+   "points": [
+    "Sözleşme haberlerinde önce alıcı ve satıcı kontrol edilmeli"
+   ],
+   "replyTo": [
+    {
+     "claim": "Sözleşme büyüme işareti",
+     "from": "risk"
+    }
+   ],
+   "sources": [],
+   "stance": "kabul",
+   "status": "bitti",
+   "summary": "Sözleşmede Astor alıcı. Haberi \"yeni sipariş aldı\" diye okumak yanlış olur. Endeks kararı aynı günlerde geldiği için fiyat düşüşünü tek bir nedene bağlamıyorum.",
+   "task": "Yavuz itirazına yanıt",
+   "trigger": "kurulum",
+   "unknowns": [],
+   "view": "nötr"
+  },
+  {
+   "id": "my4k6n9mq7dau",
+   "agent": "global",
+   "at": 1798297976650,
+   "confidence": 55,
+   "headline": "Noel öncesi Wall Street yükseldi; faiz %5'te, petrol Hürmüz haberlerine duyarlı",
+   "meeting": "my4k6mu083wx9",
+   "ms": 16642,
+   "objections": [],
+   "points": [
+    "S&P 500: 7.430,93 (günlük +%0,71). Kısa seans, kapanış 24 Aralık. Zirvenin (7.818,93) yaklaşık %5 altında.",
+    "VIX 14,82, iki ayı aşkın sürenin en düşük seviyesi. Düşük VIX, yatırımcıların yakın vadede büyük dalgalanma beklemediğini gösterir. Kredi piyasası aynı rahatlığı göstermiyor.",
+    "ABD 10 yıllık faiz yaklaşık %5,03-5,04, dolar endeksi (doların büyük para birimlerine karşı değeri) 106,06-106,17. Brent 88 dolar (bir kaynak) ile 90,80 dolar (başka kaynak) arasında. WTI yaklaşık 80,9 dolar.",
+    "Gelişme 1: Hürmüz yakınında tanker saldırıları sonrası petrol kısa süre yükseldi, ardından Beyaz Saray'ın acil saldırı beklenmediği yönündeki mesajıyla geri çekildi. Haberle hareketin aynı günde olması nedensellik kanıtı değil.",
+    "Gelişme 2: ABD-Çin ticaret ateşkesinin uzatılması ve yüksek faiz. Bir analiz sitesine göre Fed (ABD Merkez Bankası) Ocak'ta faiz artırabilir; bu tek kaynaklı ve doğrulanmamış. Türkiye etkisi: yüksek ABD faizi ve güçlü dolar gelişmekte olan ülke varlıklarına baskı yapabilir. Petrol yükselirse enflasyon ve cari açık endişesi artabilir. Risk iştahı korunursa Borsa İstanbul ve tahviller destek bulabilir. Hepsi koşullu."
+   ],
+   "sources": [
+    {
+     "title": "Macro Themes - Thursday, December 24, 2026",
+     "url": "https://macropedic.substack.com/p/macro-themes-thursday-december-24"
+    },
+    {
+     "title": "Stock Market Today: December 24, 2026",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
+    },
+    {
+     "title": "Market report 2026-12-24 · Issue #7 · akroeger2004/portfolio-watch",
+     "url": "https://github.com/akroeger2004/portfolio-watch/issues/7"
+    },
+    {
+     "title": "Stock Market Close December 24, 2026: S&P 500 7,430.93 (+0.71%)",
+     "url": "https://portfolio-terminal.com/markets/stock-market-close/december-24-2026"
+    },
+    {
+     "title": "US Close 24 Dec 2026: S&P 500 +0.71%, AGLT +22.83%",
+     "url": "https://swingfolio.com/daily/us/2026-12-24/afternoon"
+    },
+    {
+     "title": "S&P 500 climbs 0.71% to 7,430.93 as Nasdaq and Dow extend two-session winning streak",
+     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+    },
+    {
+     "title": "US Stock Market Today Dec 24, 2026 — S&P 500, Dow & Nasdaq Close",
+     "url": "https://vittarthi.com/markets/us"
+    },
+    {
+     "title": "Stock Market Today: Dow, S&P 500 Edge Up as Oil Slides 3.5%",
+     "url": "https://journalarta.com/en/2026/12/24/stock-market-today-dow-and-sp-500-edge-higher-as-oil-prices-slide/"
+    },
+    {
+     "title": "Stock Market Today (Dec 24): Futures, Movers and Why They Moved",
+     "url": "https://raspberrytrades.com/stock-market-today"
+    },
+    {
+     "title": "Is the Stock Market Open on Christmas and New Year’s? 2026-27 Hours - FourWeekMBA",
+     "url": "https://fourweekmba.com/stock-market-holidays-2026-2027/"
+    },
+    {
+     "title": "Stock Market Holiday Hours: Christmas and New Year 2026/27",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/stock-market-holiday-hours-christmas-new-year-2026"
+    },
+    {
+     "title": "U.S. Stock Market Holidays 2026: Closures & Early Closes",
+     "url": "https://stockmarkethours.org/stock-market-holidays-2026"
+    }
+   ],
+   "status": "bitti",
+   "summary": "Piyasalar bugün kapalı, son veriler 24 Aralık kapanışına ait. S&P 500 (ABD'nin 500 büyük şirketinin endeksi) 7.430,93'e çıktı. VIX (korku endeksi) 14,82'ye geriledi. ABD 10 yıllık tahvil faizi yaklaşık %5,03, dolar endeksi yaklaşık 106,1. Brent petrol 88-90,8 dolar arasında, kaynaklar çelişiyor. Risk iştahı ılımlı artıyor ama yüksek faiz ve Orta Doğu gerginliği nedeniyle kırılgan. Türkiye için küresel risk iştahı ve petrol fiyatı belirleyici olabilir.",
+   "task": "Günlük tarama: Piyasa taraması",
+   "trigger": "sen",
+   "unknowns": [
+    "Brent'in resmi kapanışı: kaynaklar 88 ile 90,80 dolar arası veriyor",
+    "Fed'in Ocak'ta gerçekten faiz artırıp artırmayacağı (tek kaynaklı iddia)",
+    "Hürmüz ve İran gerginliğinin seyri",
+    "28 Aralık'ta piyasalar açılınca fiyatların nasıl tepki vereceği",
+    "Türk varlıklarının (BIST, TL, tahvil) son fiyatları bu taramada bulunamadı"
+   ],
+   "view": "nötr",
+   "web": true
+  },
+  {
+   "id": "my4k6nj98iyg1",
+   "agent": "bist",
+   "at": 1798297976997,
+   "confidence": 60,
+   "headline": "BIST 100 haftayı yükselişle kapattı; Noel nedeniyle işlem hacmi zayıf kaldı",
+   "meeting": "my4k6mu083wx9",
+   "ms": 30980,
+   "objections": [],
+   "points": [
+    "Endeks cuma günü 11.073,51 puandan kapandı (-%0,19). Aynı gün bankacılık endeksi yüzde 1 yükselirken BIST 100'deki hisselerin 57'si düştü, 38'i yükseldi.",
+    "Haftanın ilk işlem gününde endeks yüzde 0,80 artmıştı. Salı günü yüzde 1,52 düştü, perşembe günü yüzde 1,32 yükseldi. Haftalık kapanış +%0,58 oldu.",
+    "KAP (Kamuyu Aydınlatma Platformu, şirketlerin resmî bildirim sistemi) kaydına göre bir banka, 23 Aralık'tan itibaren en fazla 1 milyar adet C grubu payını geri alabilecek. Program için 15 milyar liraya kadar kaynak ayrıldı. Sonuçta bankanın adı yok. Aynı dönemdeki banka hissesi yükselişiyle bildirim arasında nedensellik kanıtlanmış değil.",
+    "Karşılaştırma: ASELS yüzde 0,27, THYAO yüzde 0,88 düştü. Endeksteki yüzde 0,19'luk düşüşten biraz daha fazla geriledi.",
+    "Teknik analistlere göre 10.900 ile 10.800 puan destek (düşüşte alıcıların beklendiği seviye), 11.200 ile 11.300 puan direnç (yükselişte satışın beklendiği seviye) konumunda."
+   ],
+   "rejected": [],
+   "saved": 3,
+   "sources": [
+    {
+     "title": "Borsa günü düşüşle tamamladı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/-borsa-gunu-dususle-tamamladi/4171183"
+    },
+    {
+     "title": "Borsa günü yükselişle tamamladı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4166237"
+    },
+    {
+     "title": "Borsa İstanbul açıldı 26 Aralık Cumartesi 2026: BIST 100’de yeni gelişmeler",
+     "url": "https://finans.mynet.com/haber/detay/borsa/borsa-istanbul-acildi-26-aralik-cumartesi-2026-bist-100-de-yeni-gelismeler/587548/"
+    },
+    {
+     "title": "BIST 100 günü yükselişle tamamladı",
+     "url": "https://www.borsamatik.com.tr/bist-100-gunu-yukselisle-tamamladi-haber-182392"
+    },
+    {
+     "title": "BIST 100 endeksi günü yüzde 1,32 yükselişle tamamladı - Hibya Haber Ajansı",
+     "url": "https://hibya.com/bist-100-endeksi-gunu-yuzde-132-yukselisle-tamamladi-1134830"
+    },
+    {
+     "title": "BIST 100 endeksi günü yüzde 0,31 değer kazanarak 10.922,46 puandan tamamladı - Haberler",
+     "url": "https://www.haberler.com/ekonomi/bist-100-endeksi-gunu-yuzde-0-31-deger-kazanarak-20492308-haberi/"
+    },
+    {
+     "title": "BIST 100 endeksi günü yüzde 1,32 yükselişle tamamladı - urfadabugun",
+     "url": "https://www.urfadabugun.com/haber/283730/bist-100-endeksi-gunu-yuzde-132-yukselisle-tamamladi.html"
+    },
+    {
+     "title": "BIST 100 günü düşüşle tamamladı: 11.073,51 puan",
+     "url": "https://ekonomipolitikasi.com.tr/bist-100-gunu-dususle-tamamladi-1107351-puan/"
+    },
+    {
+     "title": "BIST 100, altın, dolar ve avro haftayı yükselişle tamamladı",
+     "url": "https://www.yorumla.net/ekonomi/haber/bist-100-altin-dolar-ve-avro-haftayi-yukselisle-tamamladi/146619"
+    },
+    {
+     "title": "Borsa günü düşüşle tamamladı haberi - Borsavegündem.com",
+     "url": "https://www.borsavegundem.com/haber/borsa-gunu-dususle-tamamladi-1918950"
+    },
+    {
+     "title": "15 hissede özel emirle işlem yapıldı; ASELS, TUPRS, BIMAS, THYAO, FROTO listede… - Ekonomim",
+     "url": "https://www.ekonomim.com/finans/haberler/borsa/15-hissede-ozel-emirle-islem-yapildi-asels-tuprs-bimas-thyao-froto-listede-haberi-936198"
+    },
+    {
+     "title": "ASELS, TUPRS, THYAO! Borsada 26 milyon lotu aşan özel emir hareketi",
+     "url": "https://www.hisse.net/haber/asels-tuprs-thyao-borsada-26-milyon-lotu-asan-ozel-emir-hareketi-110662"
+    }
+   ],
+   "status": "bitti",
+   "summary": "BIST 100 endeksi (100 büyük şirketin hisse performansını ölçen gösterge) cuma günü yüzde 0,19 düşüşle 11.073,51 puandan kapandı. Hafta bazında ise yüzde 0,58 arttı. Küresel piyasaların çoğu Noel nedeniyle kapalıydı ve likidite (alım satım derinliği) düşüktü. THYAO ve ASELS için resmî kapanışı bulabildim. TUPRS, BIMAS ve AKBNK için güvenilir ve tarihli bir kapanış bulamadığım için listeye koymadım. Bu bir simülasyondur, yatırım tavsiyesi değildir.",
+   "task": "Günlük tarama: Piyasa taraması",
+   "trigger": "sen",
+   "unknowns": [
+    "TUPRS, BIMAS ve AKBNK için 25 Aralık resmî kapanışı bulunamadı",
+    "Geri alım bildirimini yapan bankanın adı sonuçlarda yok, KAP'tan doğrulanmalı",
+    "Düşük hacimli tatil seansı olduğu için hareketin yönü kalıcı bir eğilim göstermeyebilir",
+    "Gelecek haftanın makro veri takvimi ve küresel piyasa yönü belirsiz"
+   ],
+   "view": "nötr",
+   "web": true
+  },
+  {
+   "id": "my4k6nrr1cqd8",
+   "agent": "us",
+   "at": 1798297977303,
+   "confidence": 62,
+   "headline": "ABD hisseleri kısa Noel arifesi seansını yükselişle kapattı; belirsizlikler sürüyor",
+   "meeting": "my4k6mu083wx9",
+   "ms": 36471,
+   "objections": [],
+   "points": [
+    "Ticaret ateşkesi: ABD-Çin 6 aylık uzatma açıkladı; haberler yükselişle aynı güne denk geldi. Ateşkes, gümrük vergisi belirsizliğini azaltabilir, ama fiyat hareketinin tek nedeni olduğu kanıtlanmış değil.",
+    "Nvidia: S&P Global notu 22 Aralık'ta AA'dan AA-'ye indirdi, görünüm negatif (notun düşme eğilimi). Hisse o gün %4,6 düştü, 24 Aralık'ta $141,83'e geldi. 1 Ocak'taki çip ihracat yasası süresi ve Çin'in olası karşı adımları belirsiz.",
+    "Seans dışı: 24 Aralık 16:59 ET'de SPY kapanışın %0,05 altındaydı (Yahoo Finance). Resmî kapanış fiyatları ayrı tutuldu.",
+    "Haftalık: S&P 500 haftayı %1,78 artıda bitirdi, zirvesinin yaklaşık %5 altında. Nasdaq Composite zirvenin yaklaşık %8,7 altında.",
+    "Bilanço takvimi ve USD/TRY kuru bu taramada doğrulanamadı; bu yüzden TL etkisi hesaplanmadı."
+   ],
+   "rejected": [],
+   "saved": 6,
+   "sources": [
+    {
+     "title": "Christmas ceasefire begins after strikes kill 16 in Ukraine, S&P 500 at 7,378.44",
+     "url": "https://noctaaa.substack.com/p/daily-brief-thursday-24-december-2026"
+    },
+    {
+     "title": "Stock Market News for Dec 24, 2026 - December 24, 2026 - Zacks.com",
+     "url": "https://www.zacks.com/stock/news/3050074/stock-market-news-for-dec-24-2026"
+    },
+    {
+     "title": "Market Review: December 24, 2026",
+     "url": "https://www.eoption.com/market-review-december-24-2026/"
+    },
+    {
+     "title": "Stock Market Close December 24, 2026: S&P 500 7,430.93 (+0.71%)",
+     "url": "https://portfolio-terminal.com/markets/stock-market-close/december-24-2026"
+    },
+    {
+     "title": "US Close 24 Dec 2026: S&P 500 +0.71%, AGLT +22.83%",
+     "url": "https://swingfolio.com/daily/us/2026-12-24/afternoon"
+    },
+    {
+     "title": "S&P 500 climbs 0.71% to 7,430.93 as Nasdaq and Dow extend two-session winning streak",
+     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+    },
+    {
+     "title": "Stock Market Today, December 24, 2026: US Stocks Close Higher on Christmas Eve",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+    },
+    {
+     "title": "US Stock Market Today Dec 24, 2026 — S&P 500, Dow & Nasdaq Close",
+     "url": "https://vittarthi.com/markets/us"
+    },
+    {
+     "title": "US Stocks Close Christmas Eve Higher as S&P 500 Gains 0.7% to 7,431 and Tech Rebound Extends, With All 11 Sectors Up - The Private Banker",
+     "url": "https://leprivatebanker.com/2026/12/24/us-stocks-close-christmas-eve-higher-as-sp-500-gains-0-7-to-7431-and-tech-rebound-extends-with-all-11-sectors-up/"
+    },
+    {
+     "title": "Is the Stock Market Open on Christmas and New Year’s? 2026-27 Hours - FourWeekMBA",
+     "url": "https://fourweekmba.com/stock-market-holidays-2026-2027/"
+    },
+    {
+     "title": "Stock Market Holidays 2026 — Are NYSE and Nasdaq Open?",
+     "url": "https://www.aarp.org/money/personal-finance/stock-market-holidays/"
+    },
+    {
+     "title": "What Will the Last Four Trading Days of 2026 Look Like for Wall Street?",
+     "url": "https://kalkine.com/news/general-news/what-will-the-last-four-trading-days-of-2026-look-like-for-wall-street"
+    }
+   ],
+   "status": "bitti",
+   "summary": "Son resmî kapanış 24 Aralık, seans 13:00 ET'de bitti (25 Aralık tatil, bugün cumartesi). S&P 500 %0,71 artışla 7.430,93 oldu. Aynı gün ABD-Çin ticaret ateşkesi 6 ay uzatıldı. Haberler yükselişle aynı güne denk geldi, ancak nedensellik kanıtlı değil. Nvidia, kredi notu indirimi ve ihracat yasası belirsizliğiyle haftayı yatay kapattı. Piyasa 28 Aralık Pazartesi açılıyor. TL etkisi için güvenilir kur bulunamadı.",
+   "task": "Günlük tarama: Piyasa taraması",
+   "trigger": "sen",
+   "unknowns": [
+    "USD/TRY kuru bulunamadı, TL bazlı getiri hesaplanamadı",
+    "Önümüzdeki günlerin bilanço takvimi doğrulanmadı",
+    "Ateşkes ve ihracat yasası gelişmelerinin fiyatlara gerçek etkisi belirsiz",
+    "AAPL ve MSFT için seans dışı fiyat bulunamadı",
+    "Pazartesi 28 Aralık seansının yönü bilinmiyor"
+   ],
+   "view": "nötr",
+   "web": true
+  },
+  {
+   "id": "my4k6nzz44b1b",
+   "agent": "crypto",
+   "at": 1798297977599,
+   "confidence": 55,
+   "headline": "Bitcoin 49 bin dolar civarında yatay; Coinbase açığı ve aşırı korku öne çıktı",
+   "meeting": "my4k6mu083wx9",
+   "ms": 44141,
+   "objections": [],
+   "points": [
+    "Fiyat: BTC yaklaşık 49.467 dolar (CoinGecko, 24 saatte +%0,5). Kaynaklar arasında %1,3 ile -%1,3 arasında farklı değişim görünüyor. ETH yaklaşık 1.575 dolar (Coinbase, 24 saatte -%0,25).",
+    "Oynaklık: BTC'nin son 24 saatlik aralığı yaklaşık 48.620–50.240 dolar, yani tepe ile dip arasında yaklaşık %3,3 fark. Aralık ayında yaklaşık %17 düştü, ETH'nin 24 saatlik aralığı ise 1.514–1.604 dolar.",
+    "Gelişme 1 (saklama/saldırı riski): Coinbase'in Noel günü bir açık yaşadığı bildirildi. Haberlerde yaklaşık 80 milyon dolar kaybı geçiyor ama kayıp tutarı, nedeni ve müşteri etkisi netleşmedi. Fiyatla nedensellik kurulamaz.",
+    "Gelişme 2 (ETF akışı): Spot Bitcoin ETF'lerine (borsada işlem gören Bitcoin fonları) 24 Aralık'ta yaklaşık 281,7 milyon dolar giriş oldu. Aralık genelinde ise yaklaşık 1,7 milyar dolar çıkış var. Fiyat 50 bin doların üstünde kalamadı.",
+    "Duygu: Korku ve Açgözlülük Endeksi 14 ile aşırı korku bölgesinde. Son 24 saatte yaklaşık 298,8 milyon dolarlık pozisyon zorla kapatıldı (tasfiye), bu da oynaklığı artırır."
+   ],
+   "rejected": [],
+   "saved": 2,
+   "sources": [
+    {
+     "title": "Bitcoin (BTC) Price USD Today, News, Charts, Market Cap",
+     "url": "https://www.coinbase.com/price/bitcoin"
+    },
+    {
+     "title": "Bitcoin Price Today - Live BTC Price Chart",
+     "url": "https://bitcoin.org/price/"
+    },
+    {
+     "title": "Bitcoin price today - BTC price chart & live trends",
+     "url": "https://www.kraken.com/prices/bitcoin"
+    },
+    {
+     "title": "Bitcoin Price: BTC/USD Live Price Chart, Market Cap & News Today",
+     "url": "https://www.coingecko.com/en/coins/bitcoin"
+    },
+    {
+     "title": "Bloomberg Strategist: Bitcoin’s Downward Momentum Intensifying, Liquidity Retrenchment May Affect Assets",
+     "url": "https://kucoin.com/news/flash/bloomberg-strategist-bitcoin-s-downward-momentum-intensifying-liquidity-retrenchment-may-affect-assets"
+    },
+    {
+     "title": "Bitcoin (BTC) Price Today: BTC Live Price, Charts, News - Crypto.com International",
+     "url": "https://crypto.com/en/price/bitcoin"
+    },
+    {
+     "title": "Bitcoin Price Today",
+     "url": "https://www.okx.com/en-us/price/bitcoin-btc"
+    },
+    {
+     "title": "$49,430.08 Bitcoin Price (BTC/USD) Today",
+     "url": "https://www.binance.com/en/price/bitcoin"
+    },
+    {
+     "title": "Bitcoin (BTC) Price Today & Live USD Chart",
+     "url": "https://www.btcc.com/en-US/price/btc"
+    },
+    {
+     "title": "Live Ethereum Price, Charts & News - ETH Today",
+     "url": "https://www.etoro.com/markets/eth"
+    },
+    {
+     "title": "Ethereum Price Today",
+     "url": "https://www.coinglass.com/currencies/ETH"
+    },
+    {
+     "title": "Ethereum (ETH) Price USD Today, News, Charts, Market Cap",
+     "url": "https://www.coinbase.com/price/ethereum"
+    }
+   ],
+   "status": "bitti",
+   "summary": "26 Aralık 2026 Cumartesi, İstanbul 18:12 itibarıyla Bitcoin yaklaşık 49,5 bin dolar, Ethereum yaklaşık 1,58 bin dolar. İki önemli gelişme var. Birincisi, Coinbase'in Noel gününde bir güvenlik açığı (exploit) yaşadığı bildirildi. Rakamlar kaynaklara göre değişiyor ve ayrıntılar doğrulanmalı. İkincisi, Noel ralli ETF girişleriyle geldi ama kalıcı olmadı. Korku endeksi 14 ile aşırı korku bölgesinde. Önce saklama riski: borsada tutulan varlık, borsa açığından etkilenebilir. Bu bir sanal simülasyondur, yatırım tavsiyesi değildir.",
+   "task": "Günlük tarama: Piyasa taraması",
+   "trigger": "sen",
+   "unknowns": [
+    "Coinbase açığının gerçek tutarı, nedeni ve müşteri varlıklarına etkisi",
+    "ETF girişlerinin 28 Aralık'tan sonra sürüp sürmeyeceği",
+    "Fiyatların tam 18:12 İstanbul saatine ait olup olmadığı (kaynaklar farklı saatlerde güncelleniyor)",
+    "Düzenleme tarafında yeni bir karar olup olmadığı (bu taramada doğrulanmadı)"
+   ],
+   "view": "nötr",
+   "web": true
+  },
+  {
+   "id": "my4k6o751w6bu",
+   "agent": "fund",
+   "at": 1798297977857,
+   "confidence": 55,
+   "headline": "TCMB faizi %36'da sabit tuttu; kur ve altın hafta sonu yatay",
+   "meeting": "my4k6mu083wx9",
+   "ms": 18368,
+   "objections": [],
+   "points": [
+    "TCMB, 10 Aralık'ta politika faizini (bankalar arası borçlanmanın ana faizi) %36'da sabit bıraktı. Karar metni enflasyonun ana eğiliminde düşüş görüldüğünü, jeopolitik risklerin yukarı yönlü riski sürdürdüğünü belirtti.",
+    "TCMB Aralık anketinde yıl sonu enflasyon beklentisi %29,93'e geriledi. Bu bir beklentidir, gerçekleşen enflasyon değildir.",
+    "KPI'nin yıllık getirisi bir kaynakta %44,41 görünüyor (TEFAS'tan doğrulanmadı). Bu getiri stopaj öncesi nominal rakamdır. Beklenen yıl sonu enflasyonuyla kıyaslanabilir, ama gerçekleşen TÜFE ile kıyaslamak için TÜİK verisi gerekir.",
+    "Gram altın haftalık bazda bir kaynakta %1,24 gerilemiş, başka bir kaynakta Kapalıçarşı satışı %0,47 yükselmiş görünüyor. Kaynaklar çelişiyor, bu yüzden haftalık yönü net söyleyemem.",
+    "Alış-satış makası (alış ve satış fiyatı arasındaki fark): gram altın serbest piyasada 6.034,77 alış, 6.035,87 satış (yaklaşık 1,10 TL); dolar 51,6108 alış, 51,6242 satış."
+   ],
+   "rejected": [],
+   "saved": 4,
+   "sources": [
+    {
+     "title": "Canlı Gram Altın Euro kuru ne kadar? Canlı döviz GAU EUR - Investing.com",
+     "url": "https://tr.investing.com/currencies/gau-eur"
+    },
+    {
+     "title": "Bugün çeyrek altın kaç TL? 26 Aralık Cumartesi 2026 Gram, tam, Cumhuriyet, Kapalıçarşı anlık fiyatlar",
+     "url": "https://finans.mynet.com/haber/detay/altin/bugun-ceyrek-altin-kac-tl-26-aralik-cumartesi-2026-gram-tam-cumhuriyet-kapalicarsi-anlik-fiyatlar/587546/"
+    },
+    {
+     "title": "1 Gram Altın Kaç Euro?",
+     "url": "https://www.abproje.com.tr/altin/hesaplama/1-gram_altin-kac-eur"
+    },
+    {
+     "title": "26 Aralık 2026 dolar kuru, euro ve altın fiyatları",
+     "url": "https://bolgeninsesigazetesi.com/dolar-kuru-bugun-ne-kadar-26-aralik-guncel-fiyatlar"
+    },
+    {
+     "title": "Canlı Altın Fiyatları - Gram, Çeyrek, Ons Altın",
+     "url": "https://canlidoviz.com/altin-fiyatlari"
+    },
+    {
+     "title": "Bu hafta altın, dolar, euro ve borsa ne kadar kazandırdı? En çok kazandıran yatırım aracı hangisi?",
+     "url": "https://ekonomim.com/foto-galeri/ekonomi/altin-dolar-euro-ve-borsa-yukseldi-hangisi-ne-kadar-kazandirdi-galeri-939873"
+    },
+    {
+     "title": "Canlı Döviz Kurları, Altın Fiyatları, Kripto Para ve Dolar Kuru",
+     "url": "https://canlidoviz.com/"
+    },
+    {
+     "title": "Anlık Altın Fiyatları",
+     "url": "https://anlikaltinfiyatlari.com/"
+    },
+    {
+     "title": "Gram Altın Kaç Euro, 1 Gram Altın Fiyatı Kaç EUR Eder",
+     "url": "https://www.anlikaltinfiyati.com/gram-altin-kac-euro.html"
+    },
+    {
+     "title": "Altin Fiyatlari Euro - anlikaltinfiyatlari.com",
+     "url": "https://anlikaltinfiyatlari.com/altin-fiyatlari-euro"
+    },
+    {
+     "title": "İş Portföy Para Piyasası Katılım (TL) Fonu",
+     "url": "https://www.isportfoy.com.tr/is-portfoy-para-piyasasi-katilim-tl-fonu"
+    },
+    {
+     "title": "İş Portföy Para Piyasası Katılım (TL) Fonu - Yatırım Fonları - Bloomberght",
+     "url": "https://www.bloomberght.com/yatirim-fonlari/is-portfoy-para-piyasasi-katilim-tl-fonu-kpi"
+    }
+   ],
+   "status": "bitti",
+   "summary": "Gram altın 6.035,87 TL, dolar 51,62 TL, euro 55,28 TL. Cumartesi olduğu için bu rakamlar son işlem gününün fiyatlarını yansıtıyor. KPI para piyasası fonu (kısa vadeli borçlanma araçlarına yatıran düşük riskli fon) 25 Aralık'ta 1,663831 TL. Yıllık TÜFE (tüketici enflasyonu) güncel değerini bulamadım. Kur ve altındaki yatay seyir ile faiz kararı arasında nedensellik kuramam. Bu sanal bir simülasyondur, tavsiye değildir.",
+   "task": "Günlük tarama: Piyasa taraması",
+   "trigger": "sen",
+   "unknowns": [
+    "TÜİK'in son yıllık TÜFE (enflasyon) değeri bulunamadı",
+    "KPI için TEFAS'ın resmî sayfasından doğrulama yapılamadı; fiyat İş Portföy sayfasından alındı",
+    "KPI stopaj oranı yalnızca ikincil bir kaynakta %17,5 görünüyor, doğrulanmadı",
+    "Hafta sonu kapalı piyasada fiyatların pazartesi nasıl açılacağı belirsiz",
+    "Gram altın haftalık değişiminde kaynaklar çelişiyor"
+   ],
+   "view": "nötr",
+   "web": true
+  },
+  {
+   "id": "my4k7mzaaxvoy",
+   "agent": "hunter",
+   "at": 1798298022934,
+   "candidates": [
+    {
+     "market": "BIST",
+     "name": "Pay geri alımı bildiren banka (KAP'tan teyit edilecek)",
+     "sym": "BANKA (ad doğrulanmalı)",
+     "trap": "Bankanın adı bilinmiyor. Hisse yükselişiyle bildirim arasında nedensellik kanıtlanmadı. Geri alım limiti kullanılmak zorunda değil. Düşük hacimli tatil haftası yükselişi yanıltıcı olabilir.",
+     "why": "Şirketin kendi hissesini alması, yönetimin fiyatı düşük bulduğunu gösterebilir. Program büyüklüğü (15 milyar liraya kadar) ve 23 Aralık başlangıcı belgelenmiş. Bankacılık endeksindeki güçlü gün de incelenebilir."
+    },
+    {
+     "market": "ABD",
+     "name": "Nvidia",
+     "sym": "NVDA",
+     "trap": "Düşüş kredi notundan çok genel çip ya da yıl sonu işlemlerinden kaynaklanmış olabilir. AA- hâlâ güçlü bir not. ABD-Çin ateşkesinin uzaması ihracat riskini hafifletebilir.",
+     "why": "Notun indirilmesi ve negatif görünüm, hissenin 22 Aralık'ta %4,6 düşmesi ve 1 Ocak ihracat yasası tarihi, neden-sonuç zinciri açıklanabilen bir haber akışı oluşturuyor."
+    },
+    {
+     "market": "KRIPTO",
+     "name": "Coinbase (saklama riski ve Bitcoin etkisi)",
+     "sym": "COIN",
+     "trap": "Açığın boyutu ve müşteri etkisi doğrulanmadı, haberler söylenti niteliğinde olabilir. Fiyatla nedensellik kurulamaz. Düşük hacimli tatil günlerinde fiyat hareketleri abartılı olabilir.",
+     "why": "Borsada tutulan varlıklar borsa açığından etkilenebilir. Bitcoin Aralık'ta yaklaşık %17 düştü, korku endeksi 14 ve ETF akışları dalgalı. Saklama riski ayrı bir araştırma konusu."
+    }
+   ],
+   "confidence": 50,
+   "headline": "Tatil seansı sonrası üç araştırma adayı: banka geri alımı, Nvidia, Coinbase riski",
+   "meeting": "my4k6mu083wx9",
+   "ms": 12967,
+   "noSource": true,
+   "objections": [],
+   "points": [
+    "BIST 100 cuma günü %0,19 düşüşle 11.073,51'de kapandı, haftalık %0,58 arttı. Hacim düşüktü, bu yüzden hareket kalıcı bir eğilim göstermeyebilir.",
+    "Aynı gün bankacılık endeksi %1 yükselirken endeksteki hisselerin 57'si düştü. Bir banka 15 milyar liraya kadar pay geri alım programı bildirdi (geri alım: şirketin kendi hissesini piyasadan alması). Bankanın adı kaynaklarda yok, KAP'tan doğrulanmalı.",
+    "Nvidia'nın kredi notu 22 Aralık'ta AA'dan AA-'ye indirildi ve görünüm negatif. 1 Ocak'taki çip ihracat yasası süresi belirsizlik yaratıyor.",
+    "Coinbase'in Noel günü güvenlik açığı yaşadığı bildirildi. Haberlerde yaklaşık 80 milyon dolar geçiyor ama tutar, neden ve müşteri etkisi netleşmedi. Bitcoin yaklaşık 49,5 bin dolarda yatay.",
+    "ABD 10 yıllık faizi yaklaşık %5,03 ve Brent petrol kaynaklara göre 88-90,8 dolar. Yüksek faiz ve petrol, Türkiye için koşullu risk taşıyor."
+   ],
+   "sources": [],
+   "status": "bitti",
+   "summary": "Piyasalar Noel nedeniyle düşük hacimle işlem gördü ve veriler 24-25 Aralık kapanışlarına ait. Nedeni açıklanabilen üç konu öne çıkıyor: bankanın KAP'a bildirdiği pay geri alımı, Nvidia'nın kredi notu indirimi ve ihracat yasası belirsizliği, Coinbase güvenlik açığı sonrası saklama riski. Bunlar öneri değil, toplantıda incelenecek araştırma konularıdır. Bu bir sanal simülasyondur.",
+   "task": "Günlük tarama: Aday arama",
+   "trigger": "sen",
+   "unknowns": [
+    "Geri alım bildiren bankanın adı ve KAP kaydının ayrıntıları",
+    "Nvidia için ihracat yasası ve Çin'in olası karşı adımlarının sonucu",
+    "Coinbase açığının gerçek tutarı, nedeni ve müşteri varlıklarına etkisi",
+    "28 Aralık'ta ABD piyasaları açılınca fiyat tepkisi",
+    "Brent'in resmi kapanışı ve Fed'in Ocak'ta faiz artırıp artırmayacağı (tek kaynaklı, doğrulanmamış)",
+    "USD/TRY kuru ve TL bazlı getiriler, TUPRS, BIMAS ve AKBNK kapanışları, güncel yıllık enflasyon"
+   ],
+   "view": "nötr",
+   "web": true
+  },
+  {
+   "id": "my4k7xnegiu95",
+   "agent": "ceo",
+   "at": 1798298036762,
+   "confidence": 57,
+   "disagreements": [
+    "Resmi bir itiraz metni yok; Denetçi ve Risk Yöneticisi görüşleri bu özette yer almıyor, bu yüzden Bekle kararı için çatışma kontrolü eksik.",
+    "Analistlerin hepsi nötr (%55-62) ama gerekçeleri farklı: ABD tarafı düşük VIX ve ateşkesle rahat, kredi piyasası ve faiz tarafı ise temkinli.",
+    "Brent için kaynaklar çelişiyor; petrol yönü belirsiz olduğundan Türkiye etkisi için net görüş kurulamıyor.",
+    "Haber-fiyat aynı güne denk geliyor (ateşkes, geri alım, Coinbase) ama hiçbirinde nedensellik kanıtı yok.",
+    "Bekle kararı şu durumda geçersiz olur: Pazartesi açılışta büyük sapma, petrolde keskin sıçrama ya da eksik verilerin (kur, enflasyon, kapanışlar) doğrulanması."
+   ],
+   "headline": "Bekle: piyasalar kapalı, kanıt zayıf, portföyler tamamen nakitte",
+   "meeting": "my4k6mu083wx9",
+   "ms": 10930,
+   "objections": [],
+   "points": [
+    "BIST 100 cuma %0,19 düşüp 11.073,51'de kapandı; hafta +%0,58. Tatil nedeniyle hacim zayıf, hareket kalıcı eğilim göstermeyebilir.",
+    "S&P 500 24 Aralık'ta %0,71 artışla 7.430,93'e çıktı; VIX (korku endeksi) 14,82. ABD 10 yıllık faiz yaklaşık %5,03.",
+    "Bitcoin yaklaşık 49,5 bin dolar; Aralık'ta yaklaşık %17 düştü. Korku endeksi 14 (aşırı korku). Coinbase güvenlik açığının boyutu belirsiz.",
+    "TCMB faizi %36'da sabit tuttu. Gram altın 6.035,87 TL, dolar 51,62 TL, euro 55,28 TL (son işlem günü fiyatları).",
+    "Portföyler: 100, 1.000, 10.000 ve 50.000 TL kasaların tümü nakitte; açık pozisyon ve değişim yok."
+   ],
+   "sources": [],
+   "status": "bitti",
+   "summary": "Bugün cumartesi; ABD ve Borsa İstanbul kapalı, veriler 24-25 Aralık kapanışlarına ait. BIST 100 (100 büyük şirketin endeksi) 11.073,51'de, haftalık +%0,58. S&P 500 7.430,93'te. Bitcoin yaklaşık 49,5 bin dolarda yatay. Dört sanal kasa da nakitte. Yeni Al/Sat kararı yok; duruş Bekle. Bu bir simülasyondur, yatırım tavsiyesi değildir.",
+   "task": "Günlük tarama: Günlük özet",
+   "trigger": "sen",
+   "unknowns": [
+    "Brent petrolün resmi kapanışı: kaynaklar 88 ile 90,80 dolar arası veriyor",
+    "Fed'in Ocak'ta faiz artırıp artırmayacağı (tek kaynaklı, doğrulanmamış iddia)",
+    "TUPRS, BIMAS ve AKBNK için güvenilir kapanış bulunamadı; USD/TRY kuru ABD analistinin taramasında doğrulanamadı",
+    "Geri alım yapan bankanın adı (KAP'tan doğrulanmalı) ve Coinbase açığının gerçek tutarı",
+    "Yıllık enflasyon (TÜFE) güncel değeri bulunamadı; Fon ve Varlık Analisti raporu da yarım kaldı",
+    "28 Aralık'ta piyasalar açılınca fiyatların nasıl tepki vereceği"
+   ],
+   "view": "nötr",
+   "watch": [
+    "28 Aralık Pazartesi ABD ve BIST açılışı; BIST'te 10.800-10.900 destek (düşüşte alıcı beklenen bölge), 11.200-11.300 direnç (satış beklenen bölge)",
+    "Hürmüz ve İran gerginliği ile petrol fiyatı; Türkiye için enflasyon ve cari açık riski",
+    "1 Ocak çip ihracat yasası süresi ve Nvidia'nın kredi notu görünümü",
+    "ABD faizinin %5 üzerinde kalması ve güçlü dolar; gelişmekte olan ülke varlıklarına baskı olabilir",
+    "Coinbase olayının netleşmesi ve Bitcoin ETF akışlarının devamı"
+   ],
+   "web": false
+  },
+  {
+   "id": "z-20261227-bist",
+   "agent": "bist",
+   "at": 1798319679002,
+   "confidence": 65,
+   "headline": "Geri alım yapan banka İş Bankası; eksik üç kapanış bulundu",
+   "meeting": "z-20261227-gunluk",
+   "objections": [],
+   "points": [
+    "ISCTR cuma günü %4,78 artışla 13,60 TL, bankacılık endeksi +%1,00",
+    "Geri alım üst sınırı 1 milyar pay, süre 31 Aralık 2027'ye kadar; tutar üst sınırdır, taahhüt değildir",
+    "TUPRS -%0,86, BIMAS -%0,44, AKBNK +%0,25",
+    "BIST 100'de 38 hisse yükseldi, 57 hisse düştü"
+   ],
+   "sources": [
+    {
+     "title": "Bloomberg HT piyasa özeti 25 Aralık",
+     "url": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963"
+    },
+    {
+     "title": "Foreks: İş Bankası geri alım kararı",
+     "url": "https://www.foreks.com/haber/detay/6b2ab47902cc4f6e734a7349/PICNEWS/tr/is-bankasi-ndan-azami-1-milyar-adet-c-grubu-pay-geri-alma-karari-22-12-26/"
+    },
+    {
+     "title": "KAP bildirimi özeti (borsacoo)",
+     "url": "https://borsacoo.com/bildirim/116648"
+    },
+    {
+     "title": "Foreks TUPRS",
+     "url": "https://www.foreks.com/sembol-detay/H2122/tuprs/tupras/"
+    },
+    {
+     "title": "BS Finans kapanış",
+     "url": "https://bsfinans.com/borsa-istanbul-gunu-nasil-kapatti-25-aralik-2026/"
+    }
+   ],
+   "status": "bitti",
+   "summary": "Borsa kapalı, son veri 25 Aralık. BIST 100 11.073,51 puan. Dün adı bulunamayan banka İş Bankası (ISCTR) çıktı: 15 milyar TL'ye kadar pay geri alımı (şirketin kendi hissesini alması) yapabilecek. İlk gün, 23 Aralık'ta yaklaşık 541 milyon TL'lik alım bildirdi. TUPRS 345,25, BIMAS 393,00 ve AKBNK 59,05 TL'den kapandı.",
+   "task": "Günlük tarama: Piyasa taraması",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "24 ve 25 Aralık'taki geri alım tutarları",
+    "Hisse yükselişinin ne kadarının geri alımla ilgili olduğu"
+   ],
+   "view": "nötr"
+  },
+  {
+   "id": "z-20261227-business",
+   "agent": "business",
+   "at": 1798319813064,
+   "confidence": 50,
+   "headline": "Arsa sunum paketi, harita posterinden daha güçlü görünüyor",
+   "meeting": "",
+   "objections": [],
+   "points": [
+    "Armut'ta arsa drone çekimi 3.000-10.000 TL",
+    "Bazı talepler parsel sınırının videoda görünmesini istiyor",
+    "Kişiye özel haritalar 799,95 TL'den başlıyor, ücretsiz dijital alternatif var"
+   ],
+   "sources": [
+    {
+     "title": "Armut: arsa drone çekimi fiyatları",
+     "url": "https://armut.com/fiyatlari/arsa-drone-cekimi_176771"
+    },
+    {
+     "title": "ParcelView3D (SaaS Browser)",
+     "url": "https://saasbrowser.com/lt/saas/1464945/parcelview3d"
+    },
+    {
+     "title": "ÇiçekSepeti: yıldız haritası",
+     "url": "https://www.ciceksepeti.com/kisiye-ozel-dogum-gunu-yildiz-haritasi-renkli-tasarim-cerceveli-tablo-kc9977537"
+    },
+    {
+     "title": "ÇiçekSepeti: epoksi şehir haritası",
+     "url": "https://www.ciceksepeti.com/istediginiz-yerin-43x52cm-ahsapepoxy-sehir-haritasi-opak-sedef-epoxy-cam-cerceve-kcm87143609"
+    },
+    {
+     "title": "WaveSpeed: ücretsiz harita posteri",
+     "url": "https://wavespeed.ai/tr/free-tools/city-map-poster"
+    }
+   ],
+   "status": "bitti",
+   "summary": "İki fikri fiyat ve rakip açısından kontrol ettim. Arsa sunumunda gerçek müşteri talepleri ve 3.000-10.000 TL'lik drone fiyat aralığı var; harita bilgisi avantaj sağlar. Poster tarafında ücretsiz bir araç aynı işi yaptığı için rekabet sert. Gelir sayıları varsayımdır. Önce ödeme yapmaya hazır bir müşteri bulunmalı.",
+   "task": "Gelir fikirleri araştırması",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "Emlakçıların drone'suz pakete ödeyeceği fiyat",
+    "Parsel ve uydu verisinin ticari kullanım koşulları"
+   ],
+   "view": "nötr"
+  },
+  {
+   "id": "z-20261227-ceo",
+   "agent": "ceo",
+   "at": 1798319679007,
+   "confidence": 60,
+   "disagreements": [
+    "Lara, İş Bankası geri alımını araştırmaya değer buluyor; Kerem fiyat yükselişini geri alıma bağlayacak kanıt olmadığını söylüyor",
+    "Deniz'e göre petrol riski açılışta fiyatlara yansıyabilir; ancak haberin tek kaynağı İran tarafı olduğu için ekip yön belirtmiyor"
+   ],
+   "headline": "Fiyatlar durdu, bilgi boşlukları kapandı; pazartesi petrolü izliyoruz",
+   "meeting": "z-20261227-gunluk",
+   "objections": [],
+   "points": [
+    "TUPRS, BIMAS ve AKBNK kapanışları ilk kez kayda girdi",
+    "Gündemdeki en yakın tarih: ABD çip yasası için 1 Ocak",
+    "Sanal kasalarda açık pozisyon yok"
+   ],
+   "sources": [],
+   "status": "bitti",
+   "summary": "Hafta sonu yeni kapanış yok, ama dünkü dört soru yanıtlandı: geri alım yapan banka İş Bankası, Brent kapanışı 90,80 dolar, yıllık enflasyon %30,08, Coinbase'te çalınan para şirkete ait. Yeni risk, Hürmüz'deki doğrulanmamış mayın haberleri. Bu özette yeni Al ya da Sat kararı yok.",
+   "task": "Günlük tarama: Günlük özet",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "Pazartesi açılış fiyatları",
+    "Hürmüz haberlerinin doğruluğu"
+   ],
+   "view": "nötr",
+   "watch": [
+    "28 Aralık Pazartesi petrol açılışı ve Hürmüz haberlerinin doğrulanması",
+    "Çip yasasının imzası ve Çin'in karşılığı",
+    "İş Bankası'nın yeni geri alım bildirimleri",
+    "30 Aralık Fed tutanakları, ocak başında aralık enflasyonu"
+   ]
+  },
+  {
+   "id": "z-20261227-crypto",
+   "agent": "crypto",
+   "at": 1798319679004,
+   "confidence": 58,
+   "headline": "Coinbase açığı doğruladı: çalınan şirket parası, müşteri fonu değil",
+   "meeting": "z-20261227-gunluk",
+   "objections": [],
+   "points": [
+    "Hata yatırma işlemlerini işleyen yazılımdaydı, şirkete göre kapatıldı",
+    "Bitcoin 24 saatlik aralığı 48.698-50.169 dolar, yaklaşık %3 fark",
+    "Bitcoin 7 günde yaklaşık %5 arttı (CoinGecko); başka bir kaynak haftalık artışı %11,6 veriyor, hesap dönemleri farklı olabilir",
+    "BitMine 76 haftalık Ethereum alım serisini bitirdi"
+   ],
+   "sources": [
+    {
+     "title": "BleepingComputer: Coinbase",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+    },
+    {
+     "title": "GBHackers: Coinbase",
+     "url": "https://gbhackers.com/coinbase-confirms-christmas-day-exploit/"
+    },
+    {
+     "title": "CoinGecko Bitcoin",
+     "url": "https://www.coingecko.com/en/coins/bitcoin"
+    },
+    {
+     "title": "crypto.news haftalık özet",
+     "url": "https://crypto.news/bitcoin-50k-bitmine-ethereum-coinbase-theft-weekly-recap/"
+    }
+   ],
+   "status": "bitti",
+   "summary": "Coinbase, Noel günü yazılım hatasının kullanılmasıyla şirket fonlarının çalındığını doğruladı ve müşteri varlıklarının etkilenmediğini açıkladı. Zincir üstü analistler kaybı yaklaşık 85-86 milyon dolar hesaplıyor, şirket tutarı doğrulamadı. Bitcoin CoinGecko'da yaklaşık 49.382 dolar. Sayfada saat yazmadığı için bu fiyat kayda işlenmedi. Önce saklama riski: borsada duran varlık, borsanın güvenliğine bağlıdır.",
+   "task": "Günlük tarama: Piyasa taraması",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "Kesin kayıp tutarı ve geri alınıp alınamayacağı",
+    "Müşteri fonlarıyla ilgili açıklamanın bağımsız doğrulaması"
+   ],
+   "view": "nötr"
+  },
+  {
+   "id": "z-20261227-fund",
+   "agent": "fund",
+   "at": 1798319679005,
+   "confidence": 65,
+   "headline": "Yıllık enflasyon %30,08; getiriler artık bununla karşılaştırılabilir",
+   "meeting": "z-20261227-gunluk",
+   "objections": [],
+   "points": [
+    "Ekimde yıllık enflasyon %29,77 idi, kasımda yeniden %30'u geçti",
+    "Yılbaşından kasım sonuna artış %28,94",
+    "Aralık enflasyonu ocak başında açıklanacak",
+    "Dolar alış-satış farkı cuma akşamı yaklaşık 0,03 TL (51,6123 / 51,6427)"
+   ],
+   "sources": [
+    {
+     "title": "Forbes Türkiye: kasım enflasyonu",
+     "url": "https://www.forbes.com.tr/ekonomi/kasim-ayi-enflasyonu-yuzde-1-11-yillik-enflasyon-yuzde-30-08-oldu"
+    },
+    {
+     "title": "hisse.net: TÜİK kasım",
+     "url": "https://www.hisse.net/haber/tuik-acikladi-kasim-ayi-enflasyonunda-beklenen-rakamlar-geldi-110029"
+    },
+    {
+     "title": "Bloomberg HT piyasa özeti 25 Aralık",
+     "url": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963"
+    }
+   ],
+   "status": "bitti",
+   "summary": "Dün eksik kalan enflasyon verisi bulundu: TÜİK'e göre TÜFE (tüketici fiyatları) kasımda yıllık %30,08, aylık %1,11 arttı. Gram altın 25 Aralık akşamı 6.035,03 TL, dolar 51,63 TL idi. Hafta sonu yeni resmî fiyat yok, son kayıtlar 26 Aralık'tan. Bir yatırımın TL getirisi %30'un altındaysa satın alma gücü azalmış demektir.",
+   "task": "Günlük tarama: Piyasa taraması",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "KPI fonunun TEFAS'tan doğrulanmış net getirisi",
+    "Fon stopaj oranının güncel resmî değeri"
+   ],
+   "view": "nötr"
+  },
+  {
+   "id": "z-20261227-global",
+   "agent": "global",
+   "at": 1798319679001,
+   "confidence": 55,
+   "headline": "Piyasalar kapalı; Hürmüz'den doğrulanmamış mayın haberi pazartesi açılışını belirsizleştiriyor",
+   "meeting": "z-20261227-gunluk",
+   "objections": [],
+   "points": [
+    "Brent haftalık yaklaşık %3,4 arttı (87,80'den 90,80 dolara, tek kaynağın hesabı)",
+    "ABD 10 yıllık faizi 24 Aralık kapanışında %5,04",
+    "Tanker haberinin kaynağı İran devlet medyası, bağımsız doğrulama yok",
+    "Olaylar piyasa kapalıyken yaşandı, fiyat tepkisi henüz görülmedi"
+   ],
+   "sources": [
+    {
+     "title": "Global Oil Shock: Brent 25 Aralık",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-jubail-ras-isa-25-december-2026/"
+    },
+    {
+     "title": "ValuePlays haftalık özet",
+     "url": "https://www.valueplays.net/2026/12/26/weekly-market-brief-dec-25-2026/"
+    },
+    {
+     "title": "Asharq Al-Awsat: Hürmüz",
+     "url": "https://english.aawsat.com/world/5357073-four-tankers-hit-mines-near-strait-hormuz"
+    },
+    {
+     "title": "Deccan Herald / Reuters",
+     "url": "https://www.deccanherald.com/world/asia/four-tankers-hit-mines-near-strait-of-hormuz-reports-4268321"
+    }
+   ],
+   "status": "bitti",
+   "summary": "Hafta sonu yeni fiyat yok. Brent petrol 24 Aralık'ta 90,80 dolardan kapandı, dünkü çelişki böylece çözüldü. İran ordusu dört tankerin Hürmüz yakınında mayına çarptığını söyledi, Reuters bunu doğrulayamadı. ABD 10 yıllık tahvil faizi %5,04. Türkiye için koşullu risk: petrol yükselirse enflasyon ve cari açık (ülkenin dışarıya ödediği fark) baskısı artabilir.",
+   "task": "Günlük tarama: Piyasa taraması",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "Tanker olayının gerçek nedeni ve boyutu",
+    "Pazartesi petrol açılışı",
+    "VIX, dolar endeksi ve S&P 500 bu taramada yeniden kontrol edilmedi"
+   ],
+   "view": "nötr"
+  },
+  {
+   "id": "z-20261227-hunter",
+   "agent": "hunter",
+   "at": 1798319679006,
+   "candidates": [
+    {
+     "market": "ABD",
+     "name": "Nvidia",
+     "sym": "NVDA",
+     "trap": "İç kontrol zayıflığı ve soruşturmalar varken ucuz görünmesi yanıltıcı olabilir.",
+     "why": "Gelir ikiye katlanırken hisse rekor kapanışının yaklaşık %41 altında; 1 Ocak yasa tarihi yakın."
+    },
+    {
+     "market": "BIST",
+     "name": "İş Bankası (C)",
+     "sym": "ISCTR",
+     "trap": "Hisse iki günden kısa sürede hızla yükseldi, haber fiyata yansımış olabilir. Üst sınır harcama sözü değildir.",
+     "why": "Geri alım kararı KAP'ta ve ilk alım bildirildi."
+    },
+    {
+     "market": "BIST",
+     "name": "Tüpraş",
+     "sym": "TUPRS",
+     "trap": "Petrolün yükselmesi rafineri kârının artması demek değildir; tanker haberi de doğrulanmadı.",
+     "why": "Petrol ve rafineri kârlılığı Hürmüz gelişmelerine duyarlı olabilir."
+    }
+   ],
+   "confidence": 52,
+   "headline": "Üç araştırma konusu: Nvidia, İş Bankası, Tüpraş",
+   "meeting": "z-20261227-gunluk",
+   "objections": [],
+   "points": [
+    "Nvidia: yasa için son gün 1 Ocak",
+    "ISCTR: 23 Aralık'ta yaklaşık 541 milyon TL geri alım",
+    "TUPRS: 345,25 TL, petrol haberi piyasa kapalıyken geldi"
+   ],
+   "sources": [
+    {
+     "title": "KAP bildirimi özeti (borsacoo)",
+     "url": "https://borsacoo.com/bildirim/116648"
+    },
+    {
+     "title": "Foreks TUPRS",
+     "url": "https://www.foreks.com/sembol-detay/H2122/tuprs/tupras/"
+    },
+    {
+     "title": "FinanceFeeds: Nvidia",
+     "url": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/"
+    }
+   ],
+   "status": "bitti",
+   "summary": "Üç konunun da nedeni açıklanabilir bir takvimi var. Nvidia'da 1 Ocak yasa tarihi, İş Bankası'nda fiilen başlayan geri alım, Tüpraş'ta Hürmüz kaynaklı petrol belirsizliği. Bunlar öneri değil, araştırma konusudur. Tarihi en yakın ve verisi en bol olduğu için bugünkü toplantıya Nvidia'yı gösteriyorum.",
+   "task": "Günlük tarama: Aday arama",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "Pazartesi açılış fiyatları",
+    "Tüpraş'ın güncel rafineri marjı"
+   ],
+   "view": "nötr"
+  },
+  {
+   "id": "z-20261227-nvda-audit",
+   "agent": "auditor",
+   "at": 1798319730606,
+   "confidence": 60,
+   "counter": "Hisse, bilinen kötü haberlere rağmen haftayı yatay kapattı. İmzadan sonra belirsizlik azalırsa beklemek fırsat maliyeti yaratabilir.",
+   "headline": "Çin etkisi “sıfır” değil, bir kaynak da kusurlu",
+   "meeting": "z-20261227-nvda",
+   "objections": [
+    {
+     "claim": "Çin geliri tahmine dahil değil, etki sınırlı",
+     "to": "fundamental",
+     "why": "Tahmin yalnızca veri merkezi gelirini dışlıyor. Çin merkezli müşteriler geçen çeyrekte gelirin %9,5'iydi, karşı adım bu bölümü de etkileyebilir."
+    }
+   ],
+   "points": [
+    "Kaynak dokuz ay için 259,7 milyar dolar yazıyor; SEC çeyrekleri toplamı yaklaşık 194,8 milyar dolar",
+    "Kefalet tutarı S&P haberinde de 118 milyar dolar olarak geçiyor, bu sayı destekleniyor",
+    "Son fiyat yarım seanstan geliyor"
+   ],
+   "sources": [],
+   "status": "bitti",
+   "summary": "Temel analiz ve piyasa raporları Çin etkisini küçük gösteriyor. Oysa risk raporunun kaynağına göre merkezi Çin'de olan müşteriler çeyrek gelirinin %9,5'i. Ayrıca bu ikincil kaynaktaki dokuz aylık faaliyet kârı, SEC'teki üç çeyreğin toplamıyla uyuşmuyor. Ondan alınan sayılar temkinli okunmalı.",
+   "task": "NVDA: 6. Bağımsız denetim",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "Çin merkezli gelirin hangi ürünlerden geldiği"
+   ],
+   "view": "nötr"
+  },
+  {
+   "id": "z-20261227-nvda-ceo",
+   "agent": "ceo",
+   "at": 1798319730608,
+   "confidence": 58,
+   "headline": "Nvidia'da Bekle: iş güçlü, denetim ve takvim riski açık",
+   "meeting": "z-20261227-nvda",
+   "objections": [],
+   "points": [
+    "Hiçbir kasada işlem yok",
+    "Yasa sonucu belli olunca yeniden bakılacak"
+   ],
+   "sources": [],
+   "status": "bitti",
+   "summary": "Orhan işin güçlü olduğunu, Yavuz riskin yüksek olduğunu savunuyor; ikisinin de kanıtı var. Kanıtlar çeliştiği ve yasa ile Çin'in karşılığı birkaç gün içinde netleşebileceği için sanal kasalar beklemede kalıyor. Bu bir simülasyon kararıdır, yatırım tavsiyesi değildir.",
+   "task": "NVDA: 7. CEO kararı",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "Çin'in karşılığı",
+    "Soruşturmaların sonucu"
+   ],
+   "view": "nötr"
+  },
+  {
+   "id": "z-20261227-nvda-fund",
+   "agent": "fundamental",
+   "at": 1798319730602,
+   "confidence": 62,
+   "headline": "Gelir ikiye katlandı, nakit üretimi güçlü",
+   "meeting": "z-20261227-nvda",
+   "metrics": [
+    {
+     "k": "Gelir",
+     "v": "115,8 milyar $ (3. çeyrek, mali 2027)"
+    },
+    {
+     "k": "Net kâr",
+     "v": "65,3 milyar $ (3. çeyrek, mali 2027)"
+    },
+    {
+     "k": "Brüt marj",
+     "v": "%74,8 (3. çeyrek)"
+    },
+    {
+     "k": "Toplam borç",
+     "v": "32,4 milyar $ (25 Ekim 2026)"
+    },
+    {
+     "k": "F/K, son dört çeyrek",
+     "v": "yaklaşık 15 (kendi hesabımız)"
+    }
+   ],
+   "objections": [],
+   "points": [
+    "Veri merkezi geliri 107,6 milyar dolar, toplamın yaklaşık %93'ü",
+    "Dokuz aylık serbest nakit akışı (yatırımdan sonra kalan nakit) 113,8 milyar dolar",
+    "F/K hesabı: 141,83 / (1,76+2,39+2,46+2,70) = 15,2",
+    "Stok 31,6'dan 39,7 milyar dolara çıktı"
+   ],
+   "sources": [
+    {
+     "title": "SEC 10-Q, 25 Ekim 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+     "title": "Nvidia 3. çeyrek açıklaması",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+    },
+    {
+     "title": "Bill Cara bilanço incelemesi",
+     "url": "https://billcara.com/posts/nvidia-fiscal-q3-2027-forensic-report-record-revenue-meets-rising-off-balance-sh"
+    },
+    {
+     "title": "FinanceFeeds: yasa takvimi",
+     "url": "https://financefeeds.com/trump-nvidia-chip-bill-sign-veto-january-1-deadline/"
+    }
+   ],
+   "status": "bitti",
+   "summary": "25 Ekim'de biten çeyrekte gelir 115,8 milyar dolar, yıllık +%103; net kâr 65,3 milyar dolar. Şirket bu çeyrek için yaklaşık 130 milyar dolar satış öngörüyor ve Çin veri merkezi gelirini hesaba katmıyor. Son dört çeyrek kârına göre F/K (fiyatın hisse başı kâra oranı) yaklaşık 15; bu bizim hesabımız. Büyümeye göre düşük görünüyor.",
+   "task": "NVDA: 2. Temel analiz",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "Yeni çeyrek sonuç tarihi doğrulanmadı",
+    "Müşterilerin yapay zekâ harcamasının sürekliliği"
+   ],
+   "view": "olumlu"
+  },
+  {
+   "id": "z-20261227-nvda-news",
+   "agent": "news",
+   "at": 1798319730601,
+   "checks": [
+    {
+     "a": "Evet, not indirimi birden çok yayında var.",
+     "q": "Haber doğru mu?"
+    },
+    {
+     "a": "Kararın sahibi S&P. Raporun kendisi değil, haberi okundu.",
+     "q": "Kaynak güvenilir mi?"
+    },
+    {
+     "a": "Not indirimi doğrudan etkilemez. Yasa ve Çin'in karşılığı etkileyebilir.",
+     "q": "Satışları etkileyebilir mi?"
+    },
+    {
+     "a": "Ceza ya da tedarik sorunu çıkarsa evet; tutar bilinmiyor.",
+     "q": "Kârlılık etkilenebilir mi?"
+    },
+    {
+     "a": "Evet, görünüm negatif olduğu için yeni indirim mümkün.",
+     "q": "Beklentiler değişebilir mi?"
+    },
+    {
+     "a": "22 Aralık -%4,60, 23 Aralık +%4,36.",
+     "q": "Fiyat ya da hacimde olağan dışı hareket var mı?"
+    },
+    {
+     "a": "Kısmen olabilir; hisse iki günde düşüşü geri aldı. Kanıtlanamaz.",
+     "q": "Zaten fiyatlanmış olabilir mi?"
+    },
+    {
+     "a": "İç kontrol sorunu düzeltilene kadar sürebilir.",
+     "q": "Etki geçici mi, uzun vadeli mi?"
+    }
+   ],
+   "confidence": 55,
+   "headline": "İki ağır haber aynı güne denk geldi: not indirimi ve çip yasası",
+   "meeting": "z-20261227-nvda",
+   "objections": [],
+   "points": [
+    "Not indirimi en az iki bağımsız yayında doğrulandı",
+    "İhracat ihlali iddiaları soruşturuluyor, kanıtlanmış ihlal yok",
+    "SpaceX'in 250 milyar dolarlık alım haberi tek isimsiz kaynağa dayanıyor: doğrulanmamış"
+   ],
+   "sources": [
+    {
+     "title": "The National: S&P not indirimi",
+     "url": "https://www.thenationalnews.com/future/technology/2026/12/22/nvidia-stock-sp-rating-aa-/"
+    },
+    {
+     "title": "Virginia Business / Reuters",
+     "url": "https://virginiabusiness.com/sp-500-nasdaq-end-lower-on-chip-export-curbs-nvidia-downgrade/"
+    },
+    {
+     "title": "FinanceFeeds: Nvidia haftaya bakış",
+     "url": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/"
+    }
+   ],
+   "status": "bitti",
+   "summary": "S&P, 22 Aralık'ta Nvidia'nın kredi notunu (borç ödeme gücü puanı) AA'dan AA-'ye indirdi, görünümü negatif yaptı. Gerekçe iç kontrol zayıflığı ve yönetim. S&P finansal gücü hâlâ sağlam buluyor. Çip ihracat yasası da imza bekliyor. Hisse o gün %4,6 düştü; hangi haberin ne kadar etkilediği ayrıştırılamaz.",
+   "task": "NVDA: 1. Haber incelemesi",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "Soruşturmaların süresi ve olası ceza"
+   ],
+   "view": "olumsuz"
+  },
+  {
+   "id": "z-20261227-nvda-reply",
+   "agent": "fundamental",
+   "at": 1798319730607,
+   "confidence": 50,
+   "headline": "İki itirazı kısmen kabul ediyorum, görüşüm zayıflayarak olumlu kalıyor",
+   "meeting": "z-20261227-nvda",
+   "objections": [],
+   "points": [
+    "Faaliyet kârı 77,5 milyar dolar, yıllık +%115",
+    "Güven %62'den %50'ye indi"
+   ],
+   "replyTo": [
+    {
+     "claim": "Son dört çeyrek kârına göre hisse düşük fiyatlı",
+     "from": "risk",
+     "why": "Nakit dışı kazanç itirazı haklı. Faaliyet kârı büyümesi ise bu kalemden bağımsız."
+    },
+    {
+     "claim": "Çin geliri tahmine dahil değil, etki sınırlı",
+     "from": "auditor",
+     "why": "Kabul: veri merkezi dışındaki Çin geliri risk altında olabilir."
+    }
+   ],
+   "sources": [
+    {
+     "title": "SEC 10-Q, 25 Ekim 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+    }
+   ],
+   "stance": "kısmen kabul",
+   "status": "bitti",
+   "summary": "F/K hesabım nakit dışı kazançları ayıklamıyor, bu doğru; oranı “ucuz” kanıtı olarak tek başına kullanmayacağım. Çin etkisi de sıfır değil. Yine de son çeyrekte faaliyet kârı, yani asıl işten kazanılan para, %115 arttı ve bu kazançlardan etkilenmiyor. Bu yüzden işin gücüne dair görüşümü koruyor, güvenimi düşürüyorum.",
+   "task": "NVDA: İtiraza yanıt",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "Tek seferlik kalemler ayıklandığında hisse başı kâr"
+   ],
+   "view": "olumlu"
+  },
+  {
+   "id": "z-20261227-nvda-risk",
+   "agent": "risk",
+   "at": 1798319730605,
+   "confidence": 64,
+   "headline": "Güçlü kârın yanında büyük kefalet ve kontrol riski var",
+   "meeting": "z-20261227-nvda",
+   "objections": [
+    {
+     "claim": "Son dört çeyrek kârına göre hisse düşük fiyatlı",
+     "to": "fundamental",
+     "why": "Kârın bir bölümü nakit dışı yatırım kazancı. Dokuz ayda 25,5 milyar dolar, net kârın yaklaşık %14'üne denk (vergi öncesi, kaba oran). Müşterilere verilen 118 milyar dolarlık kefalet de F/K'da görünmez."
+    }
+   ],
+   "points": [
+    "Üç müşteri çeyrek gelirinin %36'sını oluşturuyor (%14, %11, %11)",
+    "Şirket, ihracat soruşturmasından önemli ceza çıkabileceğini SEC raporunda yazıyor",
+    "Dokuz aylık net kârın içinde 25,5 milyar dolarlık nakit dışı hisse kazancı var"
+   ],
+   "risk": "Yüksek",
+   "sources": [
+    {
+     "title": "Bill Cara bilanço incelemesi",
+     "url": "https://billcara.com/posts/nvidia-fiscal-q3-2027-forensic-report-record-revenue-meets-rising-off-balance-sh"
+    },
+    {
+     "title": "Chip Dispatch: S&P gerekçesi",
+     "url": "https://chipdispatch.com/articles/congress-ai-chip-bill-sends-nvidia-down-4-s-p-cuts-rating-to-aa"
+    },
+    {
+     "title": "SEC 10-Q, 25 Ekim 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+    }
+   ],
+   "status": "bitti",
+   "summary": "Risk yüksek. Şirket iç kontrollerinde önemli zayıflık açıkladı, birden çok kurum soruşturuyor. İş ortakları için verdiği kefaletin üst sınırı 118 milyar dolar. Son dört kapanıştan hesaplanan günlük oynaklık yaklaşık %4,5, ama örnek çok küçük. %5 ağırlıkta %30 düşüşün kaybı 100, 1.000, 10.000 ve 50.000 TL kasalarda 1,5, 15, 150 ve 750 TL olur.",
+   "task": "NVDA: 5. Risk hesabı ve itiraz",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "Kefaletlerin ne kadarının ödeneceği; bugüne kadar ödeme yapılmadı"
+   ],
+   "view": "olumsuz"
+  },
+  {
+   "id": "z-20261227-nvda-tech",
+   "agent": "technical",
+   "asset": {
+    "ccy": "USD",
+    "market": "ABD",
+    "name": "Nvidia",
+    "sym": "NVDA"
+   },
+   "at": 1798319730603,
+   "closes": [
+    {
+     "at": "2026-12-15",
+     "p": 119.22
+    },
+    {
+     "at": "2026-12-21",
+     "p": 141.44
+    },
+    {
+     "at": "2026-12-22",
+     "p": 134.93
+    },
+    {
+     "at": "2026-12-23",
+     "p": 140.81
+    },
+    {
+     "at": "2026-12-24",
+     "p": 141.83
+    }
+   ],
+   "confidence": 50,
+   "headline": "Dipten dönüş var, hacim onayı yok",
+   "levels": [
+    {
+     "k": "destek",
+     "src": "FinanceFeeds",
+     "v": 133.61
+    },
+    {
+     "k": "direnç",
+     "src": "FinanceFeeds",
+     "v": 145.93
+    }
+   ],
+   "meeting": "z-20261227-nvda",
+   "objections": [],
+   "points": [
+    "Destek 133,61 dolar: haftanın en düşük fiyatı",
+    "Direnç 145,93 dolar: haftanın en yükseği",
+    "Aynı haftada bir gün -%4,6, ertesi gün +%4,4"
+   ],
+   "price": {
+    "at": "2026-12-24",
+    "ch": 0.72,
+    "p": 141.83,
+    "src": "FinanceFeeds (Yahoo Finance verisi)",
+    "url": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/"
+   },
+   "sources": [
+    {
+     "title": "FinanceFeeds: Nvidia haftaya bakış",
+     "url": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/"
+    }
+   ],
+   "status": "bitti",
+   "summary": "Hisse 15 Aralık'taki 119,22 dolarlık yıl dibinden %19 yükseldi, ama 6 Ekim rekorunun (239,24) yaklaşık %41 altında. Haftayı neredeyse başladığı yerde bitirdi. Son gün yarım seanstı ve hacim (el değiştiren hisse) 20 günlük ortalamanın 0,42 katıydı. Bu yüzden son yükseliş zayıf kanıttır.",
+   "task": "NVDA: 3. Teknik analiz",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "16-18 Aralık kapanışları alınmadı"
+   ],
+   "view": "nötr"
+  },
+  {
+   "id": "z-20261227-nvda-us",
+   "agent": "us",
+   "at": 1798319730604,
+   "confidence": 55,
+   "headline": "Faiz yüksek, takvim yoğun, işlem hacmi düşük",
+   "meeting": "z-20261227-nvda",
+   "objections": [],
+   "points": [
+    "Fed aralık toplantısında faizi çeyrek puan artırdı",
+    "Çip endeksi 22 Aralık'ta %4,6 geriledi: hareket yalnız Nvidia'ya özgü değildi",
+    "1 Ocak'ta borsa kapalı, yasa haberi tatile denk gelebilir"
+   ],
+   "sources": [
+    {
+     "title": "ValuePlays haftalık özet",
+     "url": "https://www.valueplays.net/2026/12/26/weekly-market-brief-dec-25-2026/"
+    },
+    {
+     "title": "Free Malaysia Today: 22 Aralık kapanışı",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/23/s-p-500-nasdaq-end-lower-after-nvidia-downgrade"
+    },
+    {
+     "title": "Reuters / Investing.com açıklayıcı",
+     "url": "https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711"
+    }
+   ],
+   "status": "bitti",
+   "summary": "ABD 10 yıllık faizi %5,04. Yüksek faiz, kârı gelecekte beklenen hisselerin değerini baskılayabilir. Yılın son işlem haftasında Fed tutanakları, yasa imzası ve Hürmüz haberleri üst üste geliyor. Yasanın doğrudan etkisi sınırlı görülüyor, Çin'in karşılığı ise belirsiz. TL yatırımcısı kur değişimini de üstlenir.",
+   "task": "NVDA: 4. Piyasa ortamı",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "Yeni yılda büyük fonların çip hisselerine yaklaşımı"
+   ],
+   "view": "nötr"
+  },
+  {
+   "id": "z-20261227-us",
+   "agent": "us",
+   "at": 1798319679003,
+   "confidence": 58,
+   "headline": "Trump çip yasasını imzalayacağını söyledi; son tarih 1 Ocak",
+   "meeting": "z-20261227-gunluk",
+   "objections": [],
+   "points": [
+    "Nvidia 24 Aralık kapanışı 141,83 dolar, günlük +%0,72",
+    "Fed tutanakları (faiz toplantısının ayrıntıları) 30 Aralık'ta yayımlanacak",
+    "Çin'in nadir toprak elementi ihracatını kısıtlamayı değerlendirdiği bildiriliyor",
+    "TL yatırımcısı dolar/TL değişimini de üstlenir; son kayıt 51,62 TL"
+   ],
+   "sources": [
+    {
+     "title": "Reuters / Investing.com açıklayıcı",
+     "url": "https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711"
+    },
+    {
+     "title": "FinanceFeeds: Nvidia haftaya bakış",
+     "url": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/"
+    },
+    {
+     "title": "FinanceFeeds: yasa takvimi",
+     "url": "https://financefeeds.com/trump-nvidia-chip-bill-sign-veto-january-1-deadline/"
+    }
+   ],
+   "status": "bitti",
+   "summary": "ABD borsaları pazartesi açılıyor, son kapanış 24 Aralık. Trump, Kongre'den geçen çip ihracat yasasını imzalayacağını söyledi; henüz imza haberi yok. Reuters'a göre Nvidia ve AMD'ye doğrudan etki sınırlı olabilir, çünkü Çin veri merkezi pazarı onlara zaten büyük ölçüde kapalı. Asıl belirsizlik Çin'in vereceği karşılık.",
+   "task": "Günlük tarama: Piyasa taraması",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "Yasanın imza günü ve uygulama ayrıntıları",
+    "Çin'in karşı adımı",
+    "Diğer ABD hisse ve ETF fiyatları yeniden kontrol edilmedi, 26 Aralık kaydı geçerli"
+   ],
+   "view": "nötr"
+  }
+ ],
+ "meetings": [
+  {
+   "id": "k-thyao",
+   "at": 1798297090158,
+   "end": 1798297510158,
+   "kind": "varlik",
+   "rec": "k-rec1",
+   "result": "BEKLE: THYAO’yu bekleme listesine alıyoruz",
+   "status": "bitti",
+   "steps": [
+    {
+     "agent": "news",
+     "label": "1. Haber incelemesi",
+     "report": "k08",
+     "status": "bitti"
+    },
+    {
+     "agent": "fundamental",
+     "label": "2. Temel analiz",
+     "report": "k09",
+     "status": "bitti"
+    },
+    {
+     "agent": "technical",
+     "label": "3. Teknik analiz",
+     "report": "k10",
+     "status": "bitti"
+    },
+    {
+     "agent": "bist",
+     "label": "4. Piyasa ortamı",
+     "report": "k11",
+     "status": "bitti"
+    },
+    {
+     "agent": "risk",
+     "label": "5. Risk hesabı ve itiraz",
+     "report": "k12",
+     "status": "bitti"
+    },
+    {
+     "agent": "auditor",
+     "label": "6. Bağımsız denetim",
+     "report": "k13",
+     "status": "bitti"
+    },
+    {
+     "agent": "fundamental",
+     "label": "İtiraza yanıt",
+     "report": "k14",
+     "status": "bitti"
+    },
+    {
+     "agent": "ceo",
+     "label": "7. CEO kararı",
+     "report": "k15",
+     "status": "bitti"
+    }
+   ],
+   "title": "Türk Hava Yolları (THYAO)",
+   "trigger": "kurulum",
+   "who": [
+    "news",
+    "fundamental",
+    "technical",
+    "bist",
+    "risk",
+    "auditor",
+    "ceo"
+   ]
+  },
+  {
+   "id": "my4k6mu083wx9",
+   "at": 1798297976088,
+   "end": 1798298048374,
+   "kind": "gunluk",
+   "result": "Bekle: piyasalar kapalı, kanıt zayıf, portföyler tamamen nakitte",
+   "status": "bitti",
+   "steps": [
+    {
+     "agent": "global",
+     "label": "Piyasa taraması",
+     "report": "my4k6n9mq7dau",
+     "status": "bitti"
+    },
+    {
+     "agent": "bist",
+     "label": "Piyasa taraması",
+     "report": "my4k6nj98iyg1",
+     "status": "bitti"
+    },
+    {
+     "agent": "us",
+     "label": "Piyasa taraması",
+     "report": "my4k6nrr1cqd8",
+     "status": "bitti"
+    },
+    {
+     "agent": "crypto",
+     "label": "Piyasa taraması",
+     "report": "my4k6nzz44b1b",
+     "status": "bitti"
+    },
+    {
+     "agent": "fund",
+     "label": "Piyasa taraması",
+     "report": "my4k6o751w6bu",
+     "status": "bitti"
+    },
+    {
+     "agent": "hunter",
+     "label": "Aday arama",
+     "report": "my4k7mzaaxvoy",
+     "status": "bitti"
+    },
+    {
+     "agent": "ceo",
+     "label": "Günlük özet",
+     "report": "my4k7xnegiu95",
+     "status": "bitti"
+    }
+   ],
+   "title": "Günlük tarama",
+   "trigger": "sen",
+   "who": [
+    "global",
+    "bist",
+    "us",
+    "crypto",
+    "fund",
+    "hunter",
+    "ceo"
+   ]
+  },
+  {
+   "id": "z-20261227-gunluk",
+   "at": 1798319597868,
+   "end": 1798319679008,
+   "kind": "gunluk",
+   "rec": "",
+   "result": "Fiyatlar durdu, bilgi boşlukları kapandı; pazartesi petrolü izliyoruz",
+   "status": "bitti",
+   "steps": [
+    {
+     "agent": "global",
+     "label": "Piyasa taraması",
+     "report": "z-20261227-global",
+     "status": "bitti"
+    },
+    {
+     "agent": "bist",
+     "label": "Piyasa taraması",
+     "report": "z-20261227-bist",
+     "status": "bitti"
+    },
+    {
+     "agent": "us",
+     "label": "Piyasa taraması",
+     "report": "z-20261227-us",
+     "status": "bitti"
+    },
+    {
+     "agent": "crypto",
+     "label": "Piyasa taraması",
+     "report": "z-20261227-crypto",
+     "status": "bitti"
+    },
+    {
+     "agent": "fund",
+     "label": "Piyasa taraması",
+     "report": "z-20261227-fund",
+     "status": "bitti"
+    },
+    {
+     "agent": "hunter",
+     "label": "Aday arama",
+     "report": "z-20261227-hunter",
+     "status": "bitti"
+    },
+    {
+     "agent": "ceo",
+     "label": "Günlük özet",
+     "report": "z-20261227-ceo",
+     "status": "bitti"
+    }
+   ],
+   "title": "Günlük tarama",
+   "trigger": "zamanlayici",
+   "who": [
+    "global",
+    "bist",
+    "us",
+    "crypto",
+    "fund",
+    "hunter",
+    "ceo"
+   ]
+  },
+  {
+   "id": "z-20261227-nvda",
+   "at": 1798319679009,
+   "end": 1798319730609,
+   "kind": "varlik",
+   "rec": "z-20261227-nvda",
+   "result": "BEKLE: iş güçlü, denetim ve takvim riski açık",
+   "status": "bitti",
+   "steps": [
+    {
+     "agent": "news",
+     "label": "1. Haber incelemesi",
+     "report": "z-20261227-nvda-news",
+     "status": "bitti"
+    },
+    {
+     "agent": "fundamental",
+     "label": "2. Temel analiz",
+     "report": "z-20261227-nvda-fund",
+     "status": "bitti"
+    },
+    {
+     "agent": "technical",
+     "label": "3. Teknik analiz",
+     "report": "z-20261227-nvda-tech",
+     "status": "bitti"
+    },
+    {
+     "agent": "us",
+     "label": "4. Piyasa ortamı",
+     "report": "z-20261227-nvda-us",
+     "status": "bitti"
+    },
+    {
+     "agent": "risk",
+     "label": "5. Risk hesabı ve itiraz",
+     "report": "z-20261227-nvda-risk",
+     "status": "bitti"
+    },
+    {
+     "agent": "auditor",
+     "label": "6. Bağımsız denetim",
+     "report": "z-20261227-nvda-audit",
+     "status": "bitti"
+    },
+    {
+     "agent": "fundamental",
+     "label": "İtiraza yanıt",
+     "report": "z-20261227-nvda-reply",
+     "status": "bitti"
+    },
+    {
+     "agent": "ceo",
+     "label": "7. CEO kararı",
+     "report": "z-20261227-nvda-ceo",
+     "status": "bitti"
+    }
+   ],
+   "title": "Nvidia (NVDA)",
+   "trigger": "zamanlayici",
+   "who": [
+    "news",
+    "fundamental",
+    "technical",
+    "us",
+    "risk",
+    "auditor",
+    "ceo"
+   ]
+  }
+ ],
+ "recs": [
+  {
+   "id": "k-rec1",
+   "at": 1798297510158,
+   "bear": "Petrol yükselir ya da jeopolitik gerilim uçuşları etkiler; %30 düşüşte 50.000 TL kasada kayıp yaklaşık 750 TL olur.",
+   "bull": "Petrol geriler, yıl sonu marjı toparlanır ve fiyat son haftaların aralığını hacimle yukarı aşar.",
+   "ccy": "TRY",
+   "confidence": 45,
+   "dissent": "Yavuz riski yüksek buluyor. Nil, TL faizinde beklemenin de savunulabilir olduğunu yazdı.",
+   "invalid": [
+    "Yakıt korunma oranının ve dördüncü çeyrek marjının açıklanması",
+    "Fiyatın 333-340 TL aralığından hacimle çıkması"
+   ],
+   "market": "BIST",
+   "meeting": "k-thyao",
+   "name": "Türk Hava Yolları",
+   "price": 337.25,
+   "priceAt": "2026-12-25",
+   "priceSrc": "Bloomberg HT",
+   "priceUrl": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963",
+   "reasons": [
+    "Güçlü çeyrek mevsimsel olabilir, dokuz aylık kâr yatay",
+    "Yakıt korunma oranı bilinmeden petrol riski ölçülemiyor",
+    "Teknik görünüm yönsüz, kapanış verisi az"
+   ],
+   "risk": "Yüksek",
+   "summary": "Kanıt alım kararına yetmiyor, izlemeye alındı. Hiçbir kasada işlem yapılmadı.",
+   "sym": "THYAO",
+   "trigger": "kurulum",
+   "unknowns": [
+    "Şirketin yakıt korunma oranı",
+    "Dördüncü çeyrek marjı"
+   ],
+   "usdtry": 51.6242,
+   "verdict": "BEKLE",
+   "votes": {
+    "auditor": "nötr",
+    "bist": "nötr",
+    "fundamental": "nötr",
+    "news": "nötr",
+    "risk": "olumsuz",
+    "technical": "nötr"
+   },
+   "weight": 0
+  },
+  {
+   "id": "z-20261227-nvda",
+   "at": 1798319730608,
+   "bear": "Çin nadir toprak ihracatını kısar ya da soruşturmadan önemli ceza çıkar; fiyat 133,61 doların altına iner.",
+   "bull": "Yasa beklenen haliyle imzalanır, Çin sert karşılık vermez, fiyat 145,93 doları normal hacimle aşar ve satış tahmini tutar.",
+   "ccy": "USD",
+   "confidence": 58,
+   "dissent": "Orhan olumlu: faaliyet kârı büyümesi güçlü. Yavuz ve Can olumsuz: kefalet, iç kontrol ve haber riski yüksek.",
+   "invalid": [
+    "Yasanın imzalanması ve Çin'in yanıtının netleşmesi",
+    "Fiyatın 133,61-145,93 dolar aralığından normal hacimle çıkması",
+    "Soruşturmalardan resmî sonuç gelmesi"
+   ],
+   "market": "ABD",
+   "meeting": "z-20261227-nvda",
+   "name": "Nvidia",
+   "price": 141.83,
+   "priceAt": "2026-12-24",
+   "priceSrc": "FinanceFeeds (Yahoo Finance verisi)",
+   "priceUrl": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/",
+   "reasons": [
+    "Temel ve risk görüşleri çelişiyor, iki tarafın da kanıtı var",
+    "Yasa ve Çin'in karşılığı kısa sürede netleşebilir",
+    "Son yükseliş yarım seansta, düşük hacimle geldi"
+   ],
+   "risk": "Yüksek",
+   "summary": "Satış ve nakit güçlü, ama iç kontrol zayıflığı, soruşturmalar ve 1 Ocak yasa tarihi açık. Hiçbir kasada işlem yapılmadı.",
+   "sym": "NVDA",
+   "trigger": "zamanlayici",
+   "unknowns": [
+    "Çin'in karşı adımı",
+    "Soruşturmaların süresi ve olası ceza",
+    "Tek seferlik kalemler hariç kâr"
+   ],
+   "usdtry": 51.6175,
+   "verdict": "BEKLE",
+   "votes": {
+    "auditor": "nötr",
+    "fundamental": "olumlu",
+    "news": "olumsuz",
+    "risk": "olumsuz",
+    "technical": "nötr",
+    "us": "nötr"
+   },
+   "weight": 0
+  }
+ ],
+ "days": [
+  {
+   "id": "2026-12-26",
+   "at": 1798298021740,
+   "prices": {
+    "AAPL": {
+     "at": "2026-12-24",
+     "ccy": "USD",
+     "ch": 0.9,
+     "p": 345.67,
+     "src": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/"
+    },
+    "ALTIN": {
+     "at": "2026-12-26",
+     "ccy": "TRY",
+     "ch": 0.01,
+     "p": 6035.87,
+     "src": "Mynet Finans",
+     "url": "https://finans.mynet.com/haber/detay/altin/bugun-ceyrek-altin-kac-tl-26-aralik-cumartesi-2026-gram-tam-cumhuriyet-kapalicarsi-anlik-fiyatlar/587546/"
+    },
+    "ASELS": {
+     "at": "2026-12-25",
+     "ccy": "TRY",
+     "ch": -0.27,
+     "p": 364.25,
+     "src": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963"
+    },
+    "BTC": {
+     "at": "2026-12-26",
+     "ccy": "USD",
+     "ch": 0.5,
+     "p": 49467.02,
+     "src": "CoinGecko",
+     "url": "https://www.coingecko.com/en/coins/bitcoin"
+    },
+    "ETH": {
+     "at": "2026-12-26",
+     "ccy": "USD",
+     "ch": -0.25,
+     "p": 1575.41,
+     "src": "Coinbase",
+     "url": "https://www.coinbase.com/price/ethereum"
+    },
+    "EURTRY": {
+     "at": "2026-12-26",
+     "ccy": "TRY",
+     "ch": -0.07,
+     "p": 55.2795,
+     "src": "Mynet Finans",
+     "url": "https://finans.mynet.com/haber/detay/altin/bugun-ceyrek-altin-kac-tl-26-aralik-cumartesi-2026-gram-tam-cumhuriyet-kapalicarsi-anlik-fiyatlar/587546/"
+    },
+    "KPI": {
+     "at": "2026-12-25",
+     "ccy": "TRY",
+     "ch": 0.101,
+     "p": 1.663831,
+     "src": "İş Portföy",
+     "url": "https://www.isportfoy.com.tr/getiri-ve-fiyatlar"
+    },
+    "MSFT": {
+     "at": "2026-12-24",
+     "ccy": "USD",
+     "ch": 1.4,
+     "p": 466.63,
+     "src": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
+    },
+    "NVDA": {
+     "at": "2026-12-24",
+     "ccy": "USD",
+     "ch": 0.72,
+     "p": 141.83,
+     "src": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
+    },
+    "QQQ": {
+     "at": "2026-12-24",
+     "ccy": "USD",
+     "ch": 0.53,
+     "p": 680.84,
+     "src": "MarketAlleys (Finnhub verisi)",
+     "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-24"
+    },
+    "SPX": {
+     "at": "2026-12-24",
+     "ccy": "PUAN",
+     "ch": 0.71,
+     "p": 7430.93,
+     "src": "CEOeconomy (CNBC/AP verisine dayalı)",
+     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+    },
+    "SPY": {
+     "at": "2026-12-24",
+     "ccy": "USD",
+     "ch": 0.79,
+     "p": 740.23,
+     "src": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/SPY/history/"
+    },
+    "THYAO": {
+     "at": "2026-12-25",
+     "ccy": "TRY",
+     "ch": -0.88,
+     "p": 337.25,
+     "src": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963"
+    },
+    "USDTRY": {
+     "at": "2026-12-26",
+     "ccy": "TRY",
+     "ch": 0.01,
+     "p": 51.6175,
+     "src": "Mynet Finans",
+     "url": "https://finans.mynet.com/haber/detay/altin/bugun-ceyrek-altin-kac-tl-26-aralik-cumartesi-2026-gram-tam-cumhuriyet-kapalicarsi-anlik-fiyatlar/587546/"
+    },
+    "XU100": {
+     "at": "2026-12-25",
+     "ccy": "PUAN",
+     "ch": -0.19,
+     "p": 11073.51,
+     "src": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/-borsa-gunu-dususle-tamamladi/4171183"
+    }
+   }
+  },
+  {
+   "id": "2026-12-27",
+   "at": 1798319679000,
+   "prices": {
+    "AKBNK": {
+     "at": "2026-12-25",
+     "ccy": "TRY",
+     "ch": 0.25,
+     "p": 59.05,
+     "src": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963"
+    },
+    "ASELS": {
+     "at": "2026-12-25",
+     "ccy": "TRY",
+     "ch": -0.27,
+     "p": 364.25,
+     "src": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963"
+    },
+    "BIMAS": {
+     "at": "2026-12-25",
+     "ccy": "TRY",
+     "ch": -0.44,
+     "p": 393,
+     "src": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963"
+    },
+    "NVDA": {
+     "at": "2026-12-24",
+     "ccy": "USD",
+     "ch": 0.72,
+     "p": 141.83,
+     "src": "FinanceFeeds (Yahoo Finance verisi)",
+     "url": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/"
+    },
+    "THYAO": {
+     "at": "2026-12-25",
+     "ccy": "TRY",
+     "ch": -0.88,
+     "p": 337.25,
+     "src": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963"
+    },
+    "TUPRS": {
+     "at": "2026-12-25",
+     "ccy": "TRY",
+     "ch": -0.86,
+     "p": 345.25,
+     "src": "Foreks",
+     "url": "https://www.foreks.com/sembol-detay/H2122/tuprs/tupras/"
+    },
+    "XU100": {
+     "at": "2026-12-25",
+     "ccy": "PUAN",
+     "ch": -0.19,
+     "p": 11073.51,
+     "src": "CNBC-e",
+     "url": "https://www.cnbce.com/borsa/borsa-dususle-kapandi-25-aralik-2026-h44822"
+    }
+   }
+  }
+ ],
+ "ideas": [
+  {
+   "id": "z-20261227-arsa",
+   "at": 1798319813063,
+   "competitors": "Armut'ta arsa drone çekimi 3.000-10.000 TL. Örnek taleplerde ada parsel sınırının videoda gösterilmesi isteniyor. Hazır yazılım tarafında ParcelView3D var, fiyatı bulunamadı.",
+   "cost": "QGIS ücretsiz; başlangıçta asıl maliyet zaman. Harita ve uydu verisinin ticari kullanım lisansı önce kontrol edilmeli.",
+   "customer": "Arsa satan küçük emlak ofisleri ve arsa sahipleri",
+   "firstStep": "Bir örnek paket hazırla, yakındaki 5 emlak ofisine göster ve ödeme yapıp yapmayacaklarını sor.",
+   "kind": "hizmet",
+   "mvp": "Tek parsel için 2 sayfalık PDF: konum, sınır, eğim, yola ve merkeze uzaklık, ayrıca 30 saniyelik harita videosu.",
+   "problem": "Arsa ilanlarında parselin yeri, sınırı, eğimi ve yola uzaklığı çoğu zaman anlaşılmıyor. Drone çekimi her ilan için pahalı kalabiliyor.",
+   "report": "z-20261227-business",
+   "revenue": "Varsayım: ayda 6 iş x 1.250 TL = 7.500 TL brüt. Vergi ve platform kesintisi hariç, garanti değil.",
+   "risk": "Resmî ölçü sanılması. Belgeye 'tanıtım amaçlıdır, aplikasyon yerine geçmez' yazılmalı; arazide sınır göstermek yetkili kişilerin işidir.",
+   "score": 68,
+   "title": "Emlakçılar için drone'suz arsa sunum paketi",
+   "trigger": "zamanlayici"
+  },
+  {
+   "id": "z-20261227-poster",
+   "at": 1798319813063,
+   "competitors": "ÇiçekSepeti'nde çerçeveli kişiye özel yıldız haritası 799,95 TL, 43x52 cm ahşap-epoksi şehir haritası 4.149 TL. WaveSpeed aynı tür şehir ve rota posterini ücretsiz üretiyor.",
+   "cost": "Yazılım ücretsiz; dijital dosya satılırsa baskı ve stok yok. Pazar yeri kesintisi araştırılmadı.",
+   "customer": "Koşucular, bisikletçiler, dağcılar ve hediye arayanlar",
+   "firstStep": "İstanbul'daki popüler bir koşu rotasıyla tek örnek yap, bir koşu grubunda fiyat sorarak ilgiyi ölç.",
+   "kind": "dijital ürün",
+   "mvp": "Tek stil, tek boyut: müşterinin GPX rotasından eğim gölgeli A3 PDF.",
+   "problem": "Yarış, gezi ya da mezuniyet anısı için kişisel hediye arayanlar hazır şehir posterlerinde kendi rotasını ve arazinin şeklini bulamıyor. Bu ihtiyaç henüz müşteriyle doğrulanmadı.",
+   "report": "z-20261227-business",
+   "revenue": "Varsayım: ayda 10 satış x 250 TL = 2.500 TL brüt. Garanti değil.",
+   "risk": "Ücretsiz araçlar işin büyük bölümünü zaten yapıyor. Fark ancak özel tasarım ve arazi verisiyle yaratılabilir. OpenStreetMap kullanılırsa kaynak belirtmek gerekir.",
+   "score": 42,
+   "title": "Rota ve arazi kabartmalı kişiye özel harita posteri",
+   "trigger": "zamanlayici"
+  }
+ ],
+ "system": [
+  {
+   "id": "bg",
+   "agent": "ceo",
+   "at": 1798319813065,
+   "note": "Günlük tarama, Nvidia toplantısı (BEKLE) ve 2 iş fikri yazıldı. 7 sembol doğrulandı; TUPRS, BIMAS ve AKBNK ilk kez kayda girdi. Atlananlar: BTC sayfasında saat olmadığı için yazılmadı; ETH, altın, döviz, KPI, SPX, SPY, QQQ, AAPL ve MSFT yenilenmedi, 26 Aralık kaydı geçerli. Bekleyen görev yoktu.",
+   "status": "tamamlandı",
+   "task": ""
+  },
+  {
+   "id": "company",
+   "schedule": "Hafta içi her sabah 07.32 civarı: piyasa taraması, bir varlık toplantısı, kuyruktaki görevler. Cuma günleri ayrıca yeni gelir fikirleri.",
+   "startDay": "2026-12-26"
+  }
+ ]
+}
